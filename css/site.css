@@ -1,0 +1,18 @@
+#site-wait{position:fixed;inset:0;display:grid;place-content:center;background:#14181a;color:#baf5d8;padding:32px;z-index:9999;line-height:1.8}
+#site-wait.site-failed{color:#f4cd97}
+#json-options{box-sizing:border-box;margin:auto;width:min(440px,94vw);padding:22px;color:#f5f9f7;background:#1c2527;border:1px solid #455453;border-radius:14px;box-shadow:0 24px 80px #0009}
+#json-options::backdrop{background:#080e10bc;backdrop-filter:blur(4px)}
+.json-head,.json-choice{display:flex;align-items:center;gap:16px}
+.json-head{justify-content:space-between;margin-bottom:14px}
+#json-title{font-size:18px;overflow-wrap:anywhere}
+#json-close{font-size:22px;background:none;border:0;color:#acbfb9;padding:2px 7px}
+#json-options button{cursor:pointer}
+.json-choice{margin-top:10px;text-align:left;width:100%;color:#ebf6f2;background:#202d2e;border:1px solid #3b4a4a;border-radius:9px;padding:16px}
+.json-choice:hover,.json-choice:focus-visible{border-color:#b4f2cf;background:#263f38}
+.json-choice svg{width:25px;height:25px;stroke:#b4f2cf;stroke-width:1.6;stroke-linejoin:round;fill:none;flex:none}
+.json-choice b{font-size:16px}
+.json-choice small,#json-status{display:block;font-size:13px;color:#bbcbc8;line-height:1.55;margin-top:5px;white-space:normal}
+#json-status:not(:empty){margin-top:15px;color:#f2d299;overflow-wrap:anywhere}
+#json-images{margin-top:12px;background:#b4f2cf;border:0;border-radius:6px;color:#112d21;padding:9px 14px;font-weight:600}
+#json-options [hidden]{display:none}
+#json-options button:disabled{cursor:wait;opacity:.6}

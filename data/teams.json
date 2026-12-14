@@ -1,0 +1,3271 @@
+{
+  "season": 2026,
+  "round": 1,
+  "league": "中国足球超级联赛",
+  "scheduleSource": "https://www.jingcai.com/data/football/comp-542-13959",
+  "coachSource": "https://www.qtx.com/csl/279354.html",
+  "note": "首发与替补按第1轮比赛名单整理，阵型和同排站位按比赛资料编排，队伍缩写和配色为演播设置。",
+  "games": [
+    {
+      "kickoff": "2026-03-06 19:35",
+      "home": "CDR",
+      "away": "SZX",
+      "score": "5-1",
+      "lineupSource": "https://news.zhibo8.com/zuqiu/2026-03-06/69aa88df2af0anative.htm",
+      "shapeSource": "https://m.qiumiwu.com/news/1878325743330"
+    },
+    {
+      "kickoff": "2026-03-07 15:30",
+      "home": "SDT",
+      "away": "LNT",
+      "score": "3-0",
+      "lineupSource": "https://m.zhibo8.com/news/web/zuqiu/2026-03-07/69abb23c56f93native.htm",
+      "shapeSource": "https://m.qiumiwu.com/news/1878904265920"
+    },
+    {
+      "kickoff": "2026-03-07 15:30",
+      "home": "TJT",
+      "away": "CQT",
+      "score": "0-0",
+      "lineupSource": "https://s.qiumibao.com/news/web/zuqiu/2026-03-07/69abab7ce5bebnative.htm",
+      "shapeSource": "https://www.tntsports.co.uk/football/china-resources-beverage-cfa-super-league/2026/live-tianjin-jinmen-tiger-chongqing-tonglianglong_mtc20006531/live-lineup.shtml"
+    },
+    {
+      "kickoff": "2026-03-07 17:00",
+      "home": "SHS",
+      "away": "DLY",
+      "score": "5-3",
+      "lineupSource": "https://m.zhibo8.com/news/web/zuqiu/2026-03-07/69abcb9b3de09native.htm",
+      "shapeSource": "https://m.qiumiwu.com/news/1878936487727"
+    },
+    {
+      "kickoff": "2026-03-07 19:35",
+      "home": "YNY",
+      "away": "QDH",
+      "score": "3-1",
+      "lineupSource": "https://news.zhibo8.com/zuqiu/2026-03-07/69abe941643eenative.htm",
+      "shapeSource": "https://m.qiumiwu.com/news/1878980948113"
+    },
+    {
+      "kickoff": "2026-03-07 19:35",
+      "home": "SHP",
+      "away": "HEN",
+      "score": "1-2",
+      "lineupSource": "https://news.zhibo8.com/zuqiu/2026-03-07/69abce3e04f30native.htm",
+      "shapeSource": "https://m.qiumiwu.com/news/1878981588679"
+    },
+    {
+      "kickoff": "2026-03-08 15:30",
+      "home": "ZHE",
+      "away": "QDX",
+      "score": "2-0",
+      "lineupSource": "https://news.zhibo8.com/zuqiu/2026-03-08/69ad05aca6134native.htm",
+      "shapeSource": "https://footypulse.org/matches/super-league/zhejiang-vs-qingdao-west-coast-2026-03-08"
+    },
+    {
+      "kickoff": "2026-03-08 19:00",
+      "home": "WHT",
+      "away": "BJG",
+      "score": "0-2",
+      "lineupSource": "https://news.zhibo8.com/zuqiu/2026-03-08/69ad5eec6b1d2native.htm",
+      "shapeSource": "https://m.qiumiwu.com/news/1879610105760"
+    }
+  ],
+  "clubs": [
+    {
+      "id": "CDR",
+      "name": "成都蓉城",
+      "coach": "约翰·阿洛伊西",
+      "primary": "#c72a35",
+      "deep": "#691523",
+      "formation": "4-2-3-1",
+      "starters": [
+        {
+          "number": 32,
+          "name": "刘殿座",
+          "flag": "CN"
+        },
+        {
+          "number": 17,
+          "name": "王东升",
+          "flag": "CN"
+        },
+        {
+          "number": 18,
+          "name": "韩鹏飞",
+          "flag": "CN"
+        },
+        {
+          "number": 28,
+          "name": "索罗金",
+          "flag": "RU"
+        },
+        {
+          "number": 2,
+          "name": "胡荷韬",
+          "flag": "CN"
+        },
+        {
+          "number": 16,
+          "name": "杨明洋",
+          "flag": "CN"
+        },
+        {
+          "number": 5,
+          "name": "马修斯·茹萨",
+          "flag": "BR"
+        },
+        {
+          "number": 11,
+          "name": "韦林顿·席尔瓦",
+          "flag": "BR"
+        },
+        {
+          "number": 10,
+          "name": "罗慕洛",
+          "flag": "BR"
+        },
+        {
+          "number": 7,
+          "name": "韦世豪",
+          "flag": "CN"
+        },
+        {
+          "number": 9,
+          "name": "费利佩",
+          "flag": "BR"
+        }
+      ],
+      "bench": [
+        {
+          "number": 1,
+          "name": "蹇韬",
+          "gk": true,
+          "flag": "CN"
+        },
+        {
+          "number": 15,
+          "name": "冉伟枫",
+          "gk": true,
+          "flag": "CN"
+        },
+        {
+          "number": 3,
+          "name": "亚历斯祖",
+          "flag": "CN"
+        },
+        {
+          "number": 4,
+          "name": "贺一然",
+          "flag": "CN"
+        },
+        {
+          "number": 19,
+          "name": "董岩锋",
+          "flag": "CN"
+        },
+        {
+          "number": 22,
+          "name": "李扬",
+          "flag": "CN"
+        },
+        {
+          "number": 23,
+          "name": "廖力生",
+          "flag": "CN"
+        },
+        {
+          "number": 29,
+          "name": "木塔力甫·依明卡日",
+          "flag": "CN"
+        },
+        {
+          "number": 39,
+          "name": "甘超",
+          "flag": "CN"
+        },
+        {
+          "number": 58,
+          "name": "廖荣祥",
+          "flag": "CN"
+        },
+        {
+          "number": 48,
+          "name": "李漠雨",
+          "flag": "CN"
+        },
+        {
+          "number": 27,
+          "name": "拜合拉木",
+          "flag": "CN"
+        }
+      ],
+      "coachFlag": "AU",
+      "crestSource": "https://343.info/crests/cdr.png",
+      "crest": "images/CDR/crest.png"
+    },
+    {
+      "id": "SZX",
+      "name": "深圳新鹏城",
+      "coach": "陈涛",
+      "primary": "#217dba",
+      "deep": "#12446c",
+      "formation": "5-4-1",
+      "starters": [
+        {
+          "number": 1,
+          "name": "季家葆",
+          "flag": "CN",
+          "photo": "images/SZX/players/01.webp"
+        },
+        {
+          "number": 21,
+          "name": "南松",
+          "flag": "CN"
+        },
+        {
+          "number": 15,
+          "name": "于睿",
+          "flag": "CN",
+          "photo": "images/SZX/players/15.webp"
+        },
+        {
+          "number": 32,
+          "name": "本科维奇",
+          "flag": "HR"
+        },
+        {
+          "number": 5,
+          "name": "胡睿宝",
+          "flag": "CN"
+        },
+        {
+          "number": 4,
+          "name": "姜至鹏",
+          "flag": "CN",
+          "photo": "images/SZX/players/04.webp"
+        },
+        {
+          "number": 34,
+          "name": "夏合扎提·吾加合买提",
+          "flag": "CN"
+        },
+        {
+          "number": 12,
+          "name": "张晓彬",
+          "flag": "CN"
+        },
+        {
+          "number": 8,
+          "name": "周定洋",
+          "flag": "CN",
+          "photo": "images/SZX/players/08.webp"
+        },
+        {
+          "number": 11,
+          "name": "阿代米",
+          "flag": "AL",
+          "photo": "images/SZX/players/11.webp"
+        },
+        {
+          "number": 7,
+          "name": "韦斯利",
+          "flag": "BR",
+          "photo": "images/SZX/players/07.webp"
+        }
+      ],
+      "bench": [
+        {
+          "number": 13,
+          "name": "彭鹏",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/SZX/players/13.webp"
+        },
+        {
+          "number": 35,
+          "name": "魏黾哲",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/SZX/players/35.webp"
+        },
+        {
+          "number": 2,
+          "name": "田逸梵",
+          "flag": "CN",
+          "photo": "images/SZX/players/02.webp"
+        },
+        {
+          "number": 17,
+          "name": "李宁",
+          "flag": "CN",
+          "photo": "images/SZX/players/17.webp"
+        },
+        {
+          "number": 20,
+          "name": "玄智健",
+          "flag": "CN",
+          "photo": "images/SZX/players/20.webp"
+        },
+        {
+          "number": 23,
+          "name": "杨一鸣",
+          "flag": "CN",
+          "photo": "images/SZX/players/23.webp"
+        },
+        {
+          "number": 29,
+          "name": "夏达龙",
+          "flag": "CN",
+          "photo": "images/SZX/players/29.webp"
+        },
+        {
+          "number": 31,
+          "name": "奥乌苏",
+          "flag": "NL",
+          "photo": "images/SZX/players/31.webp"
+        },
+        {
+          "number": 36,
+          "name": "卡尔采夫",
+          "flag": "IL",
+          "photo": "images/SZX/players/36.webp"
+        },
+        {
+          "number": 37,
+          "name": "胡家进",
+          "flag": "CN"
+        },
+        {
+          "number": 46,
+          "name": "申桓铭",
+          "flag": "CN",
+          "photo": "images/SZX/players/46.webp"
+        },
+        {
+          "number": 54,
+          "name": "姚俊毅",
+          "flag": "CN",
+          "photo": "images/SZX/players/54.webp"
+        }
+      ],
+      "coachFlag": "CN",
+      "crestSource": "https://343.info/crests/szx.png",
+      "crest": "images/SZX/crest.png",
+      "otherPortraits": [
+        {
+          "name": "加布里埃尔",
+          "role": "03号",
+          "photo": "images/SZX/players/03.webp"
+        },
+        {
+          "name": "姚均晟",
+          "role": "06号",
+          "photo": "images/SZX/players/06.webp"
+        },
+        {
+          "name": "戴伟浚",
+          "role": "10号",
+          "photo": "images/SZX/players/10.webp"
+        },
+        {
+          "name": "李龙",
+          "role": "14号",
+          "photo": "images/SZX/players/14.webp"
+        },
+        {
+          "name": "唐淼",
+          "role": "16号",
+          "photo": "images/SZX/players/16.webp"
+        },
+        {
+          "name": "张宇峰",
+          "role": "19号",
+          "photo": "images/SZX/players/19.webp"
+        },
+        {
+          "name": "赵剑非",
+          "role": "25号",
+          "photo": "images/SZX/players/25.webp"
+        },
+        {
+          "name": "余梦辉",
+          "role": "39号",
+          "photo": "images/SZX/players/39.webp"
+        },
+        {
+          "name": "张皓楠",
+          "role": "49号",
+          "photo": "images/SZX/players/49.webp"
+        },
+        {
+          "name": "王昱衡",
+          "role": "56号",
+          "photo": "images/SZX/players/56.webp"
+        },
+        {
+          "name": "罗比·尼尔森",
+          "role": "主教练",
+          "photo": "images/SZX/coach.webp"
+        }
+      ]
+    },
+    {
+      "id": "SDT",
+      "name": "山东泰山",
+      "coach": "宿茂臻",
+      "coachSource": "https://www.ppsport.com/article/news/2496593.html",
+      "primary": "#d45914",
+      "deep": "#8f310e",
+      "formation": "3-4-3",
+      "starters": [
+        {
+          "number": 14,
+          "name": "王大雷",
+          "flag": "CN"
+        },
+        {
+          "number": 35,
+          "name": "黄政宇",
+          "flag": "CN"
+        },
+        {
+          "number": 23,
+          "name": "佩德罗·阿尔瓦罗",
+          "flag": "PT"
+        },
+        {
+          "number": 33,
+          "name": "高准翼",
+          "flag": "CN"
+        },
+        {
+          "number": 7,
+          "name": "谢文能",
+          "flag": "CN"
+        },
+        {
+          "number": 22,
+          "name": "李源一",
+          "flag": "CN"
+        },
+        {
+          "number": 8,
+          "name": "马德鲁加",
+          "flag": "BR"
+        },
+        {
+          "number": 11,
+          "name": "刘洋",
+          "flag": "CN"
+        },
+        {
+          "number": 9,
+          "name": "克雷桑",
+          "flag": "BR"
+        },
+        {
+          "number": 19,
+          "name": "泽卡",
+          "flag": "BR"
+        },
+        {
+          "number": 10,
+          "name": "卡扎伊什维利",
+          "flag": "GE"
+        }
+      ],
+      "bench": [
+        {
+          "number": 1,
+          "name": "于金永",
+          "gk": true,
+          "flag": "CN"
+        },
+        {
+          "number": 36,
+          "name": "刘骐玮",
+          "gk": true,
+          "flag": "CN"
+        },
+        {
+          "number": 3,
+          "name": "彭啸",
+          "flag": "CN"
+        },
+        {
+          "number": 5,
+          "name": "郑铮",
+          "flag": "CN"
+        },
+        {
+          "number": 6,
+          "name": "王彤",
+          "flag": "CN"
+        },
+        {
+          "number": 20,
+          "name": "德尔加多",
+          "flag": "CN"
+        },
+        {
+          "number": 21,
+          "name": "刘彬彬",
+          "flag": "CN"
+        },
+        {
+          "number": 24,
+          "name": "段刘愚",
+          "flag": "CN"
+        },
+        {
+          "number": 37,
+          "name": "陈泽仕",
+          "flag": "CN"
+        },
+        {
+          "number": 17,
+          "name": "李小恒",
+          "flag": "CN"
+        },
+        {
+          "number": 29,
+          "name": "陈蒲",
+          "flag": "CN"
+        },
+        {
+          "number": 42,
+          "name": "彭逸翔",
+          "flag": "CN"
+        }
+      ],
+      "coachFlag": "CN",
+      "crestSource": "https://343.info/crests/sdt.png",
+      "crest": "images/SDT/crest.png"
+    },
+    {
+      "id": "LNT",
+      "name": "辽宁铁人",
+      "coach": "李金羽",
+      "primary": "#ae182d",
+      "deep": "#521527",
+      "formation": "4-1-4-1",
+      "starters": [
+        {
+          "number": 21,
+          "name": "韩镕泽",
+          "flag": "CN",
+          "photo": "images/LNT/players/21.webp"
+        },
+        {
+          "number": 5,
+          "name": "迪力穆拉提",
+          "flag": "CN",
+          "photo": "images/LNT/players/05.webp",
+          "photoName": "迪力穆拉提·毛拉尼牙孜"
+        },
+        {
+          "number": 15,
+          "name": "费利佩",
+          "flag": "BR",
+          "photo": "images/LNT/players/15.webp"
+        },
+        {
+          "number": 6,
+          "name": "瓦吉奇",
+          "flag": "SE"
+        },
+        {
+          "number": 35,
+          "name": "李浩然",
+          "flag": "CN",
+          "photo": "images/LNT/players/35.webp"
+        },
+        {
+          "number": 18,
+          "name": "李提香",
+          "flag": "CN",
+          "photo": "images/LNT/players/18.webp"
+        },
+        {
+          "number": 7,
+          "name": "安以恩",
+          "flag": "CN",
+          "photo": "images/LNT/players/07.webp"
+        },
+        {
+          "number": 10,
+          "name": "邦本宜裕",
+          "flag": "JP",
+          "photo": "images/LNT/players/10.webp"
+        },
+        {
+          "number": 8,
+          "name": "严鼎皓",
+          "flag": "CN",
+          "photo": "images/LNT/players/08.webp"
+        },
+        {
+          "number": 47,
+          "name": "热菲尼奥",
+          "flag": "BR",
+          "photo": "images/LNT/players/47.webp"
+        },
+        {
+          "number": 9,
+          "name": "姆本扎",
+          "flag": "CG",
+          "photo": "images/LNT/players/09.webp"
+        }
+      ],
+      "bench": [
+        {
+          "number": 1,
+          "name": "库迪热提",
+          "gk": true,
+          "flag": "CN"
+        },
+        {
+          "number": 3,
+          "name": "潘喜明",
+          "flag": "CN",
+          "photo": "images/LNT/players/03.webp"
+        },
+        {
+          "number": 4,
+          "name": "田子羿",
+          "flag": "CN"
+        },
+        {
+          "number": 26,
+          "name": "元敏诚",
+          "flag": "CN",
+          "photo": "images/LNT/players/26.webp"
+        },
+        {
+          "number": 27,
+          "name": "高嘉润",
+          "flag": "CN",
+          "photo": "images/LNT/players/27.webp"
+        },
+        {
+          "number": 28,
+          "name": "许东",
+          "flag": "CN",
+          "photo": "images/LNT/players/28.webp"
+        },
+        {
+          "number": 33,
+          "name": "田依浓",
+          "flag": "CN",
+          "photo": "images/LNT/players/33.webp"
+        },
+        {
+          "number": 36,
+          "name": "田德澳",
+          "flag": "CN",
+          "photo": "images/LNT/players/36.webp"
+        },
+        {
+          "number": 11,
+          "name": "陈彬彬",
+          "flag": "CN",
+          "photo": "images/LNT/players/11.webp"
+        },
+        {
+          "number": 14,
+          "name": "臧一锋",
+          "flag": "CN",
+          "photo": "images/LNT/players/14.webp"
+        },
+        {
+          "number": 17,
+          "name": "田玉达",
+          "flag": "CN",
+          "photo": "images/LNT/players/17.webp"
+        },
+        {
+          "number": 20,
+          "name": "桂子涵",
+          "flag": "CN"
+        }
+      ],
+      "coachFlag": "CN",
+      "crestSource": "https://343.info/crests/lnt.png",
+      "crest": "images/LNT/crest.png",
+      "otherPortraits": [
+        {
+          "name": "解锦添",
+          "role": "13号",
+          "photo": "images/LNT/players/13.webp"
+        },
+        {
+          "name": "王天爱",
+          "role": "16号",
+          "photo": "images/LNT/players/16.webp"
+        },
+        {
+          "name": "吴明屿",
+          "role": "19号",
+          "photo": "images/LNT/players/19.webp"
+        },
+        {
+          "name": "刘国博",
+          "role": "22号",
+          "photo": "images/LNT/players/22.webp"
+        },
+        {
+          "name": "张岩",
+          "role": "29号",
+          "photo": "images/LNT/players/29.webp"
+        },
+        {
+          "name": "庞盛翰",
+          "role": "30号",
+          "photo": "images/LNT/players/30.webp"
+        },
+        {
+          "name": "张洪福",
+          "role": "34号",
+          "photo": "images/LNT/players/34.webp"
+        },
+        {
+          "name": "郑家骋",
+          "role": "37号",
+          "photo": "images/LNT/players/37.webp"
+        },
+        {
+          "name": "李铈琦",
+          "role": "39号",
+          "photo": "images/LNT/players/39.webp"
+        },
+        {
+          "name": "徐正源",
+          "role": "主教练",
+          "photo": "images/LNT/coach.webp"
+        }
+      ]
+    },
+    {
+      "id": "TJT",
+      "name": "天津津门虎",
+      "coach": "于根伟",
+      "primary": "#564797",
+      "deep": "#262854",
+      "formation": "5-4-1",
+      "starters": [
+        {
+          "number": 25,
+          "name": "闫炳良",
+          "flag": "CN",
+          "photo": "images/TJT/players/25.webp"
+        },
+        {
+          "number": 29,
+          "name": "巴顿",
+          "flag": "CN",
+          "photo": "images/TJT/players/29.webp"
+        },
+        {
+          "number": 14,
+          "name": "黄嘉辉",
+          "flag": "CN",
+          "photo": "images/TJT/players/14.webp"
+        },
+        {
+          "number": 18,
+          "name": "科尔多瓦",
+          "flag": "ES",
+          "photo": "images/TJT/players/18.webp",
+          "photoName": "艾托尔·科尔多瓦"
+        },
+        {
+          "number": 6,
+          "name": "王献钧",
+          "flag": "CN",
+          "photo": "images/TJT/players/06.webp"
+        },
+        {
+          "number": 17,
+          "name": "吴兴涵",
+          "flag": "CN",
+          "photo": "images/TJT/players/17.webp"
+        },
+        {
+          "number": 8,
+          "name": "哈达斯",
+          "flag": "PT",
+          "photo": "images/TJT/players/08.webp"
+        },
+        {
+          "number": 5,
+          "name": "格劳",
+          "flag": "ES"
+        },
+        {
+          "number": 30,
+          "name": "王秋明",
+          "flag": "CN",
+          "photo": "images/TJT/players/30.webp"
+        },
+        {
+          "number": 7,
+          "name": "谢蒂内",
+          "flag": "BR",
+          "photo": "images/TJT/players/07.webp",
+          "photoName": "吉列尔梅·谢蒂内"
+        },
+        {
+          "number": 9,
+          "name": "基莱斯",
+          "flag": "ES",
+          "photo": "images/TJT/players/09.webp"
+        }
+      ],
+      "bench": [
+        {
+          "number": 21,
+          "name": "齐雨熙",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/TJT/players/21.webp"
+        },
+        {
+          "number": 3,
+          "name": "王政豪",
+          "flag": "CN",
+          "photo": "images/TJT/players/03.webp"
+        },
+        {
+          "number": 4,
+          "name": "杨帆",
+          "flag": "CN",
+          "photo": "images/TJT/players/04.webp"
+        },
+        {
+          "number": 27,
+          "name": "李嗣镕",
+          "flag": "CN"
+        },
+        {
+          "number": 31,
+          "name": "孙铭谦",
+          "flag": "CN",
+          "photo": "images/TJT/players/31.webp"
+        },
+        {
+          "number": 39,
+          "name": "蔡承峻",
+          "flag": "CN",
+          "photo": "images/TJT/players/39.webp"
+        },
+        {
+          "number": 19,
+          "name": "刘俊贤",
+          "flag": "CN",
+          "photo": "images/TJT/players/19.webp"
+        },
+        {
+          "number": 22,
+          "name": "李永佳",
+          "flag": "CN",
+          "photo": "images/TJT/players/22.webp"
+        },
+        {
+          "number": 28,
+          "name": "郭皓",
+          "flag": "CN",
+          "photo": "images/TJT/players/28.webp"
+        },
+        {
+          "number": 40,
+          "name": "石炎",
+          "flag": "CN",
+          "photo": "images/TJT/players/40.webp"
+        },
+        {
+          "number": 11,
+          "name": "谢维军",
+          "flag": "CN",
+          "photo": "images/TJT/players/11.webp"
+        },
+        {
+          "number": 20,
+          "name": "季胜攀",
+          "flag": "CN",
+          "photo": "images/TJT/players/20.webp"
+        }
+      ],
+      "coachFlag": "CN",
+      "crestSource": "https://343.info/crests/tjj.png",
+      "crest": "images/TJT/crest.png",
+      "otherPortraits": [
+        {
+          "name": "萨尔瓦多",
+          "role": "10号",
+          "photo": "images/TJT/players/10.webp"
+        },
+        {
+          "name": "刘帅",
+          "role": "16号",
+          "photo": "images/TJT/players/16.webp"
+        },
+        {
+          "name": "陈哲宣",
+          "role": "24号",
+          "photo": "images/TJT/players/24.webp"
+        },
+        {
+          "name": "张皓然",
+          "role": "26号",
+          "photo": "images/TJT/players/26.webp"
+        },
+        {
+          "name": "乃博宁林",
+          "role": "33号",
+          "photo": "images/TJT/players/33.webp"
+        },
+        {
+          "name": "李帅琪",
+          "role": "38号",
+          "photo": "images/TJT/players/38.webp"
+        }
+      ],
+      "coachPhoto": "images/TJT/coach.webp"
+    },
+    {
+      "id": "CQT",
+      "name": "重庆铜梁龙",
+      "coach": "刘建业",
+      "primary": "#b62424",
+      "deep": "#701322",
+      "formation": "3-4-3",
+      "starters": [
+        {
+          "number": 1,
+          "name": "姚浩洋",
+          "flag": "CN",
+          "photo": "images/CQT/players/01.webp"
+        },
+        {
+          "number": 3,
+          "name": "张英凯",
+          "flag": "CN",
+          "photo": "images/CQT/players/03.webp"
+        },
+        {
+          "number": 32,
+          "name": "恩加德乌",
+          "flag": "CM",
+          "photo": "images/CQT/players/32.webp"
+        },
+        {
+          "number": 33,
+          "name": "卢康",
+          "flag": "BR",
+          "photo": "images/CQT/players/33.webp"
+        },
+        {
+          "number": 38,
+          "name": "阮奇龙",
+          "flag": "CN",
+          "photo": "images/CQT/players/38.webp"
+        },
+        {
+          "number": 8,
+          "name": "李镇全",
+          "flag": "CN",
+          "photo": "images/CQT/players/08.webp"
+        },
+        {
+          "number": 10,
+          "name": "阿马杜",
+          "flag": "FR",
+          "photo": "images/CQT/players/10.webp"
+        },
+        {
+          "number": 26,
+          "name": "和晓强",
+          "flag": "CN",
+          "photo": "images/CQT/players/26.webp"
+        },
+        {
+          "number": 9,
+          "name": "肯帕努",
+          "flag": "RO",
+          "photo": "images/CQT/players/09.webp"
+        },
+        {
+          "number": 11,
+          "name": "迪马塔",
+          "flag": "BE",
+          "photo": "images/CQT/players/11.webp"
+        },
+        {
+          "number": 7,
+          "name": "向余望",
+          "flag": "CN",
+          "photo": "images/CQT/players/07.webp"
+        }
+      ],
+      "bench": [
+        {
+          "number": 31,
+          "name": "吴梓桐",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/CQT/players/31.webp"
+        },
+        {
+          "number": 4,
+          "name": "岳瑞杰",
+          "flag": "CN",
+          "photo": "images/CQT/players/04.webp"
+        },
+        {
+          "number": 5,
+          "name": "黄旭恒",
+          "flag": "CN"
+        },
+        {
+          "number": 6,
+          "name": "晋鹏翔",
+          "flag": "CN",
+          "photo": "images/CQT/players/06.webp"
+        },
+        {
+          "number": 24,
+          "name": "刘明仕",
+          "flag": "CN",
+          "photo": "images/CQT/players/24.webp"
+        },
+        {
+          "number": 37,
+          "name": "韦所为",
+          "flag": "CN",
+          "photo": "images/CQT/players/37.webp"
+        },
+        {
+          "number": 15,
+          "name": "陈纯新",
+          "flag": "CN",
+          "photo": "images/CQT/players/15.webp"
+        },
+        {
+          "number": 16,
+          "name": "张志雄",
+          "flag": "CN",
+          "photo": "images/CQT/players/16.webp"
+        },
+        {
+          "number": 22,
+          "name": "马钰均",
+          "flag": "CN"
+        },
+        {
+          "number": 17,
+          "name": "吴宇曦",
+          "flag": "CN",
+          "photo": "images/CQT/players/17.webp"
+        },
+        {
+          "number": 19,
+          "name": "杜月徵",
+          "flag": "CN",
+          "photo": "images/CQT/players/19.webp"
+        },
+        {
+          "number": 30,
+          "name": "白余涛",
+          "flag": "CN",
+          "photo": "images/CQT/players/30.webp"
+        }
+      ],
+      "coachFlag": "CN",
+      "crestSource": "https://343.info/crests/cqt.png",
+      "crest": "images/CQT/crest.png",
+      "otherPortraits": [
+        {
+          "name": "梁伟棚",
+          "role": "18号",
+          "photo": "images/CQT/players/18.webp"
+        },
+        {
+          "name": "刘佳乐",
+          "role": "21号",
+          "photo": "images/CQT/players/21.webp"
+        },
+        {
+          "name": "叶尔杰提·叶尔扎提",
+          "role": "25号",
+          "photo": "images/CQT/players/25.webp"
+        },
+        {
+          "name": "吴永强",
+          "role": "27号",
+          "photo": "images/CQT/players/27.webp"
+        }
+      ],
+      "coachPhoto": "images/CQT/coach.webp"
+    },
+    {
+      "id": "SHS",
+      "name": "上海申花",
+      "coach": "斯卢茨基",
+      "primary": "#2159bc",
+      "deep": "#102867",
+      "formation": "4-2-3-1",
+      "starters": [
+        {
+          "number": 1,
+          "name": "薛庆浩",
+          "flag": "CN",
+          "photo": "images/SHS/players/01.webp"
+        },
+        {
+          "number": 13,
+          "name": "马纳法",
+          "flag": "PT",
+          "photo": "images/SHS/players/13.webp"
+        },
+        {
+          "number": 3,
+          "name": "金顺凯",
+          "flag": "CN",
+          "photo": "images/SHS/players/03.webp"
+        },
+        {
+          "number": 5,
+          "name": "朱辰杰",
+          "flag": "CN",
+          "photo": "images/SHS/players/05.webp"
+        },
+        {
+          "number": 27,
+          "name": "陈晋一",
+          "flag": "CN",
+          "photo": "images/SHS/players/27.webp"
+        },
+        {
+          "number": 8,
+          "name": "李可",
+          "flag": "CN",
+          "photo": "images/SHS/players/08.webp"
+        },
+        {
+          "number": 15,
+          "name": "吴曦",
+          "flag": "CN",
+          "photo": "images/SHS/players/15.webp"
+        },
+        {
+          "number": 17,
+          "name": "高天意",
+          "flag": "CN",
+          "photo": "images/SHS/players/17.webp"
+        },
+        {
+          "number": 10,
+          "name": "特谢拉",
+          "flag": "PT",
+          "photo": "images/SHS/players/10.webp"
+        },
+        {
+          "number": 9,
+          "name": "拉唐",
+          "flag": "BR",
+          "photo": "images/SHS/players/09.webp"
+        },
+        {
+          "number": 29,
+          "name": "盖伊",
+          "flag": "SN",
+          "photo": "images/SHS/players/29.webp"
+        }
+      ],
+      "bench": [
+        {
+          "number": 24,
+          "name": "马镇",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/SHS/players/24.webp"
+        },
+        {
+          "number": 40,
+          "name": "王杰",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/SHS/players/40.webp"
+        },
+        {
+          "number": 2,
+          "name": "王世龙",
+          "flag": "CN",
+          "photo": "images/SHS/players/02.webp"
+        },
+        {
+          "number": 16,
+          "name": "杨泽翔",
+          "flag": "CN",
+          "photo": "images/SHS/players/16.webp"
+        },
+        {
+          "number": 26,
+          "name": "杨帅",
+          "flag": "CN",
+          "photo": "images/SHS/players/26.webp"
+        },
+        {
+          "number": 38,
+          "name": "吴启鹏",
+          "flag": "CN",
+          "photo": "images/SHS/players/38.webp"
+        },
+        {
+          "number": 21,
+          "name": "徐皓阳",
+          "flag": "CN",
+          "photo": "images/SHS/players/21.webp"
+        },
+        {
+          "number": 30,
+          "name": "谢鹏飞",
+          "flag": "CN",
+          "photo": "images/SHS/players/30.webp"
+        },
+        {
+          "number": 33,
+          "name": "汪海健",
+          "flag": "CN",
+          "photo": "images/SHS/players/33.webp"
+        },
+        {
+          "number": 43,
+          "name": "杨皓宇",
+          "flag": "CN",
+          "photo": "images/SHS/players/43.webp"
+        },
+        {
+          "number": 45,
+          "name": "韩嘉文",
+          "flag": "CN",
+          "photo": "images/SHS/players/45.webp"
+        },
+        {
+          "number": 18,
+          "name": "刘诚宇",
+          "flag": "CN",
+          "photo": "images/SHS/players/18.webp"
+        }
+      ],
+      "coachFlag": "RU",
+      "crestSource": "https://343.info/crests/shs.png",
+      "crest": "images/SHS/crest.png",
+      "otherPortraits": [
+        {
+          "name": "蒋圣龙",
+          "role": "04号",
+          "photo": "images/SHS/players/04.webp"
+        },
+        {
+          "name": "李松益",
+          "role": "06号",
+          "photo": "images/SHS/players/06.webp"
+        },
+        {
+          "name": "阿苏埃",
+          "role": "19号",
+          "photo": "images/SHS/players/19.webp"
+        },
+        {
+          "name": "朱越",
+          "role": "25号",
+          "photo": "images/SHS/players/25.webp"
+        },
+        {
+          "name": "黄铭",
+          "role": "36号",
+          "photo": "images/SHS/players/36.webp"
+        },
+        {
+          "name": "孙冬阳",
+          "role": "39号",
+          "photo": "images/SHS/players/39.webp"
+        },
+        {
+          "name": "姜宏宇",
+          "role": "41号",
+          "photo": "images/SHS/players/41.webp"
+        },
+        {
+          "name": "赵舒奕",
+          "role": "42号",
+          "photo": "images/SHS/players/42.webp"
+        },
+        {
+          "name": "程添乐",
+          "role": "44号",
+          "photo": "images/SHS/players/44.webp"
+        },
+        {
+          "name": "张斌",
+          "role": "48号",
+          "photo": "images/SHS/players/48.webp"
+        },
+        {
+          "name": "王世林",
+          "role": "49号",
+          "photo": "images/SHS/players/49.webp"
+        },
+        {
+          "name": "姜智诚",
+          "role": "50号",
+          "photo": "images/SHS/players/50.webp"
+        }
+      ]
+    },
+    {
+      "id": "DLY",
+      "name": "大连英博",
+      "coach": "李国旭",
+      "primary": "#2475b4",
+      "deep": "#113b6d",
+      "formation": "3-4-3",
+      "starters": [
+        {
+          "number": 26,
+          "name": "黄子豪",
+          "flag": "CN",
+          "photo": "images/DLY/players/26.webp"
+        },
+        {
+          "number": 2,
+          "name": "马马杜",
+          "flag": "ML",
+          "photo": "images/DLY/players/02.webp"
+        },
+        {
+          "number": 21,
+          "name": "吕鹏",
+          "flag": "CN",
+          "photo": "images/DLY/players/21.webp"
+        },
+        {
+          "number": 17,
+          "name": "李昂",
+          "flag": "CN"
+        },
+        {
+          "number": 38,
+          "name": "吕焯毅",
+          "flag": "CN",
+          "photo": "images/DLY/players/38.webp"
+        },
+        {
+          "number": 10,
+          "name": "斯坦丘",
+          "flag": "RO",
+          "photo": "images/DLY/players/10.webp"
+        },
+        {
+          "number": 4,
+          "name": "阿利米",
+          "flag": "MK",
+          "photo": "images/DLY/players/04.webp"
+        },
+        {
+          "number": 15,
+          "name": "温家宝",
+          "flag": "CN",
+          "photo": "images/DLY/players/15.webp"
+        },
+        {
+          "number": 27,
+          "name": "杨铭锐",
+          "flag": "CN",
+          "photo": "images/DLY/players/27.webp"
+        },
+        {
+          "number": 11,
+          "name": "马莱莱",
+          "flag": "CH",
+          "photo": "images/DLY/players/11.webp"
+        },
+        {
+          "number": 30,
+          "name": "阿奇姆彭",
+          "flag": "GH",
+          "photo": "images/DLY/players/30.webp"
+        }
+      ],
+      "bench": [
+        {
+          "number": 20,
+          "name": "刘伟国",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/DLY/players/20.webp"
+        },
+        {
+          "number": 5,
+          "name": "彭顺杰",
+          "flag": "CN",
+          "photo": "images/DLY/players/05.webp"
+        },
+        {
+          "number": 8,
+          "name": "张华晨",
+          "flag": "CN",
+          "photo": "images/DLY/players/08.webp"
+        },
+        {
+          "number": 14,
+          "name": "闫奕涵",
+          "flag": "CN"
+        },
+        {
+          "number": 16,
+          "name": "朱鹏宇",
+          "flag": "CN",
+          "photo": "images/DLY/players/16.webp"
+        },
+        {
+          "number": 22,
+          "name": "毛伟杰",
+          "flag": "CN",
+          "photo": "images/DLY/players/22.webp"
+        },
+        {
+          "number": 23,
+          "name": "黄山",
+          "flag": "CN",
+          "photo": "images/DLY/players/23.webp"
+        },
+        {
+          "number": 24,
+          "name": "毕津浩",
+          "flag": "CN",
+          "photo": "images/DLY/players/24.webp"
+        },
+        {
+          "number": 28,
+          "name": "孙康博",
+          "flag": "CN",
+          "photo": "images/DLY/players/28.webp"
+        },
+        {
+          "number": 33,
+          "name": "曹海清",
+          "flag": "CN",
+          "photo": "images/DLY/players/33.webp"
+        },
+        {
+          "number": 40,
+          "name": "廖锦涛",
+          "flag": "CN",
+          "photo": "images/DLY/players/40.webp"
+        },
+        {
+          "number": 44,
+          "name": "冯劲",
+          "flag": "CN",
+          "photo": "images/DLY/players/44.webp"
+        }
+      ],
+      "coachFlag": "CN",
+      "crestSource": "https://343.info/crests/dly.png",
+      "crest": "images/DLY/crest.png",
+      "otherPortraits": [
+        {
+          "name": "葛彭",
+          "role": "01号",
+          "photo": "images/DLY/players/01.webp"
+        },
+        {
+          "name": "宋岳",
+          "role": "06号",
+          "photo": "images/DLY/players/06.webp"
+        },
+        {
+          "name": "罗竞",
+          "role": "07号",
+          "photo": "images/DLY/players/07.webp"
+        },
+        {
+          "name": "德尔加多",
+          "role": "09号",
+          "photo": "images/DLY/players/09.webp"
+        },
+        {
+          "name": "冯博轩",
+          "role": "12号",
+          "photo": "images/DLY/players/12.webp"
+        },
+        {
+          "name": "王晓峰",
+          "role": "32号",
+          "photo": "images/DLY/players/32.webp"
+        },
+        {
+          "name": "张城瑞",
+          "role": "37号",
+          "photo": "images/DLY/players/37.webp"
+        },
+        {
+          "name": "曾俊豪",
+          "role": "56号",
+          "photo": "images/DLY/players/56.webp"
+        },
+        {
+          "name": "肖力荣",
+          "role": "59号",
+          "photo": "images/DLY/players/59.webp"
+        }
+      ],
+      "coachPhoto": "images/DLY/coach.webp"
+    },
+    {
+      "id": "YNY",
+      "name": "云南玉昆",
+      "coach": "乔迪",
+      "primary": "#d2571b",
+      "deep": "#813425",
+      "formation": "4-2-3-1",
+      "starters": [
+        {
+          "number": 1,
+          "name": "鲍亚雄",
+          "flag": "CN",
+          "photo": "images/YNY/players/01.webp"
+        },
+        {
+          "number": 25,
+          "name": "邓涵文",
+          "flag": "CN",
+          "photo": "images/YNY/players/25.webp"
+        },
+        {
+          "number": 33,
+          "name": "布尔克",
+          "flag": "RO",
+          "photo": "images/YNY/players/33.webp"
+        },
+        {
+          "number": 18,
+          "name": "弋腾",
+          "flag": "CN",
+          "photo": "images/YNY/players/18.webp"
+        },
+        {
+          "number": 21,
+          "name": "杨梓豪",
+          "flag": "CN",
+          "photo": "images/YNY/players/21.webp"
+        },
+        {
+          "number": 10,
+          "name": "约尼查",
+          "flag": "RO",
+          "photo": "images/YNY/players/10.webp"
+        },
+        {
+          "number": 8,
+          "name": "徐新",
+          "flag": "CN",
+          "photo": "images/YNY/players/08.webp"
+        },
+        {
+          "number": 11,
+          "name": "奥斯卡",
+          "flag": "CD",
+          "photo": "images/YNY/players/11.webp"
+        },
+        {
+          "number": 30,
+          "name": "侯永永",
+          "flag": "CN",
+          "photo": "images/YNY/players/30.webp"
+        },
+        {
+          "number": 7,
+          "name": "叶楚贵",
+          "flag": "CN",
+          "photo": "images/YNY/players/07.webp"
+        },
+        {
+          "number": 9,
+          "name": "克莱伯",
+          "flag": "BR",
+          "photo": "images/YNY/players/09.webp"
+        }
+      ],
+      "bench": [
+        {
+          "number": 14,
+          "name": "王星皓",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/YNY/players/14.webp"
+        },
+        {
+          "number": 24,
+          "name": "余鉴贤",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/YNY/players/24.webp"
+        },
+        {
+          "number": 4,
+          "name": "李松益",
+          "flag": "CN"
+        },
+        {
+          "number": 16,
+          "name": "张祥硕",
+          "flag": "CN",
+          "photo": "images/YNY/players/16.webp"
+        },
+        {
+          "number": 20,
+          "name": "唐淼",
+          "flag": "CN"
+        },
+        {
+          "number": 26,
+          "name": "张宸梁",
+          "flag": "CN",
+          "photo": "images/YNY/players/26.webp"
+        },
+        {
+          "number": 6,
+          "name": "赵宇豪",
+          "flag": "CN",
+          "photo": "images/YNY/players/06.webp"
+        },
+        {
+          "number": 15,
+          "name": "张宇峰",
+          "flag": "CN"
+        },
+        {
+          "number": 34,
+          "name": "卡约",
+          "flag": "BR",
+          "photo": "images/YNY/players/34.webp"
+        },
+        {
+          "number": 19,
+          "name": "黄紫昌",
+          "flag": "CN",
+          "photo": "images/YNY/players/19.webp"
+        },
+        {
+          "number": 27,
+          "name": "韩子龙",
+          "flag": "CN",
+          "photo": "images/YNY/players/27.webp"
+        },
+        {
+          "number": 36,
+          "name": "费尔南多",
+          "flag": "CN",
+          "photo": "images/YNY/players/36.webp"
+        }
+      ],
+      "coachFlag": "ES",
+      "crestSource": "https://343.info/crests/yny.png",
+      "crest": "images/YNY/crest.png",
+      "otherPortraits": [
+        {
+          "name": "胡睿宝",
+          "role": "02号",
+          "photo": "images/YNY/players/02.webp"
+        },
+        {
+          "name": "徐宏杰",
+          "role": "03号",
+          "photo": "images/YNY/players/03.webp"
+        },
+        {
+          "name": "石柯",
+          "role": "05号",
+          "photo": "images/YNY/players/05.webp"
+        },
+        {
+          "name": "邱圣钧",
+          "role": "13号",
+          "photo": "images/YNY/players/13.webp"
+        },
+        {
+          "name": "孙学龙",
+          "role": "17号",
+          "photo": "images/YNY/players/17.webp"
+        },
+        {
+          "name": "段刘愚",
+          "role": "22号",
+          "photo": "images/YNY/players/22.webp"
+        },
+        {
+          "name": "王智峰",
+          "role": "23号",
+          "photo": "images/YNY/players/23.webp"
+        },
+        {
+          "name": "荣家辉",
+          "role": "28号",
+          "photo": "images/YNY/players/28.webp"
+        },
+        {
+          "name": "崔麒",
+          "role": "35号",
+          "photo": "images/YNY/players/35.webp"
+        },
+        {
+          "name": "布尼亚明·阿不都沙拉木",
+          "role": "39号",
+          "photo": "images/YNY/players/39.webp"
+        }
+      ],
+      "coachPhoto": "images/YNY/coach.webp"
+    },
+    {
+      "id": "QDH",
+      "name": "青岛海牛",
+      "coach": "米兰·里斯蒂奇",
+      "primary": "#d96617",
+      "deep": "#944320",
+      "formation": "4-2-3-1",
+      "starters": [
+        {
+          "number": 28,
+          "name": "牟鹏飞",
+          "flag": "CN",
+          "photo": "images/QDH/players/28.webp"
+        },
+        {
+          "number": 37,
+          "name": "韦子弦",
+          "flag": "CN",
+          "photo": "images/QDH/players/37.webp"
+        },
+        {
+          "number": 26,
+          "name": "安杰尔科维奇",
+          "flag": "RS",
+          "photo": "images/QDH/players/26.webp"
+        },
+        {
+          "number": 4,
+          "name": "金洋洋",
+          "flag": "CN",
+          "photo": "images/QDH/players/04.webp"
+        },
+        {
+          "number": 29,
+          "name": "李苏达",
+          "flag": "CN",
+          "photo": "images/QDH/players/29.webp"
+        },
+        {
+          "number": 8,
+          "name": "林创益",
+          "flag": "CN",
+          "photo": "images/QDH/players/08.webp"
+        },
+        {
+          "number": 6,
+          "name": "埃朱马",
+          "flag": "MA",
+          "photo": "images/QDH/players/06.webp",
+          "photoName": "埃朱玛"
+        },
+        {
+          "number": 7,
+          "name": "叶博亚",
+          "flag": "GH",
+          "photo": "images/QDH/players/07.webp"
+        },
+        {
+          "number": 11,
+          "name": "梅萨乌迪",
+          "flag": "MA"
+        },
+        {
+          "number": 34,
+          "name": "金永浩",
+          "flag": "CN",
+          "photo": "images/QDH/players/34.webp"
+        },
+        {
+          "number": 10,
+          "name": "斯特兰德贝里",
+          "flag": "SE",
+          "photo": "images/QDH/players/10.webp"
+        }
+      ],
+      "bench": [
+        {
+          "number": 1,
+          "name": "刘君",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/QDH/players/01.webp"
+        },
+        {
+          "number": 43,
+          "name": "买乌兰·加帕尔",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/QDH/players/43.webp"
+        },
+        {
+          "number": 3,
+          "name": "刘军帅",
+          "flag": "CN",
+          "photo": "images/QDH/players/03.webp"
+        },
+        {
+          "number": 14,
+          "name": "孙正傲",
+          "flag": "CN",
+          "photo": "images/QDH/players/14.webp"
+        },
+        {
+          "number": 17,
+          "name": "王峤",
+          "flag": "CN",
+          "photo": "images/QDH/players/17.webp"
+        },
+        {
+          "number": 22,
+          "name": "杨聪",
+          "flag": "CN",
+          "photo": "images/QDH/players/22.webp"
+        },
+        {
+          "number": 23,
+          "name": "宋龙",
+          "flag": "CN",
+          "photo": "images/QDH/players/23.webp"
+        },
+        {
+          "number": 24,
+          "name": "颜卓彬",
+          "flag": "CN",
+          "photo": "images/QDH/players/24.webp"
+        },
+        {
+          "number": 27,
+          "name": "邝兆镭",
+          "flag": "CN",
+          "photo": "images/QDH/players/27.webp"
+        },
+        {
+          "number": 31,
+          "name": "罗森文",
+          "flag": "CN",
+          "photo": "images/QDH/players/31.webp"
+        },
+        {
+          "number": 33,
+          "name": "刘佳燊",
+          "flag": "CN",
+          "photo": "images/QDH/players/33.webp"
+        },
+        {
+          "number": 47,
+          "name": "郑传辉",
+          "flag": "CN",
+          "photo": "images/QDH/players/47.webp"
+        }
+      ],
+      "coachFlag": "RS",
+      "crestSource": "https://343.info/crests/qdh.png",
+      "crest": "images/QDH/crest.png",
+      "otherPortraits": [
+        {
+          "name": "穆斯塔帕·塔西",
+          "role": "05号",
+          "photo": "images/QDH/players/05.webp"
+        },
+        {
+          "name": "刘鑫瑜",
+          "role": "09号",
+          "photo": "images/QDH/players/09.webp"
+        },
+        {
+          "name": "李海龙",
+          "role": "16号",
+          "photo": "images/QDH/players/16.webp"
+        },
+        {
+          "name": "宋文杰",
+          "role": "19号",
+          "photo": "images/QDH/players/19.webp"
+        },
+        {
+          "name": "宫睿聪",
+          "role": "20号",
+          "photo": "images/QDH/players/20.webp"
+        },
+        {
+          "name": "刘国宝",
+          "role": "21号",
+          "photo": "images/QDH/players/21.webp"
+        },
+        {
+          "name": "车世伟",
+          "role": "30号",
+          "photo": "images/QDH/players/30.webp"
+        },
+        {
+          "name": "图费格季奇",
+          "role": "32号",
+          "photo": "images/QDH/players/32.webp"
+        },
+        {
+          "name": "李嗣镕",
+          "role": "39号",
+          "photo": "images/QDH/players/39.webp"
+        },
+        {
+          "name": "胡梓宇",
+          "role": "51号",
+          "photo": "images/QDH/players/51.webp"
+        },
+        {
+          "name": "伊鑫阳",
+          "role": "52号",
+          "photo": "images/QDH/players/52.webp"
+        },
+        {
+          "name": "崔靖尧",
+          "role": "53号",
+          "photo": "images/QDH/players/53.webp"
+        },
+        {
+          "name": "江宇涵",
+          "role": "55号",
+          "photo": "images/QDH/players/55.webp"
+        },
+        {
+          "name": "郑龙",
+          "role": "助理教练",
+          "photo": "images/QDH/assistant.webp"
+        }
+      ],
+      "coachPhoto": "images/QDH/coach.webp"
+    },
+    {
+      "id": "SHP",
+      "name": "上海海港",
+      "coach": "穆斯卡特",
+      "primary": "#c5282d",
+      "deep": "#740e21",
+      "formation": "4-4-2",
+      "starters": [
+        {
+          "number": 1,
+          "name": "颜骏凌",
+          "flag": "CN",
+          "photo": "images/SHP/players/01.webp"
+        },
+        {
+          "number": 22,
+          "name": "杨希",
+          "flag": "CN",
+          "photo": "images/SHP/players/22.webp"
+        },
+        {
+          "number": 40,
+          "name": "吾米提江·玉苏普",
+          "flag": "CN",
+          "photo": "images/SHP/players/40.webp"
+        },
+        {
+          "number": 13,
+          "name": "魏震",
+          "flag": "CN",
+          "photo": "images/SHP/players/13.webp"
+        },
+        {
+          "number": 32,
+          "name": "李帅",
+          "flag": "CN",
+          "photo": "images/SHP/players/32.webp"
+        },
+        {
+          "number": 10,
+          "name": "维塔尔",
+          "flag": "BR",
+          "photo": "images/SHP/players/10.webp",
+          "photoName": "马特乌斯·维塔尔"
+        },
+        {
+          "number": 38,
+          "name": "卢永涛",
+          "flag": "CN",
+          "photo": "images/SHP/players/38.webp"
+        },
+        {
+          "number": 8,
+          "name": "让·克劳德",
+          "flag": "TG",
+          "photo": "images/SHP/players/08.webp"
+        },
+        {
+          "number": 11,
+          "name": "加布里埃尔",
+          "flag": "BR"
+        },
+        {
+          "number": 17,
+          "name": "安佩姆",
+          "flag": "GH",
+          "photo": "images/SHP/players/17.webp"
+        },
+        {
+          "number": 33,
+          "name": "刘祝润",
+          "flag": "CN",
+          "photo": "images/SHP/players/33.webp"
+        }
+      ],
+      "bench": [
+        {
+          "number": 12,
+          "name": "陈威",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/SHP/players/12.webp"
+        },
+        {
+          "number": 4,
+          "name": "王燊超",
+          "flag": "CN",
+          "photo": "images/SHP/players/04.webp"
+        },
+        {
+          "number": 5,
+          "name": "张琳芃",
+          "flag": "CN",
+          "photo": "images/SHP/players/05.webp"
+        },
+        {
+          "number": 6,
+          "name": "张源",
+          "flag": "CN",
+          "photo": "images/SHP/players/06.webp"
+        },
+        {
+          "number": 7,
+          "name": "武磊",
+          "flag": "CN",
+          "photo": "images/SHP/players/07.webp"
+        },
+        {
+          "number": 14,
+          "name": "安永佳",
+          "flag": "CN",
+          "photo": "images/SHP/players/14.webp"
+        },
+        {
+          "number": 23,
+          "name": "傅欢",
+          "flag": "CN",
+          "photo": "images/SHP/players/23.webp"
+        },
+        {
+          "number": 28,
+          "name": "岳鑫",
+          "flag": "CN",
+          "photo": "images/SHP/players/28.webp"
+        },
+        {
+          "number": 31,
+          "name": "鲍世蒙",
+          "flag": "CN",
+          "photo": "images/SHP/players/31.webp"
+        },
+        {
+          "number": 45,
+          "name": "莱昂纳多",
+          "flag": "BR",
+          "photo": "images/SHP/players/45.webp"
+        },
+        {
+          "number": 47,
+          "name": "蒯纪闻",
+          "flag": "CN",
+          "photo": "images/SHP/players/47.webp"
+        },
+        {
+          "number": 49,
+          "name": "李新翔",
+          "flag": "CN",
+          "photo": "images/SHP/players/49.webp"
+        }
+      ],
+      "coachFlag": "AU",
+      "crestSource": "https://343.info/crests/shp.png",
+      "crest": "images/SHP/crest.png",
+      "otherPortraits": [
+        {
+          "name": "蒋光太",
+          "role": "03号",
+          "photo": "images/SHP/players/03.webp"
+        },
+        {
+          "name": "王振澳",
+          "role": "19号",
+          "photo": "images/SHP/players/19.webp"
+        },
+        {
+          "name": "杨世元",
+          "role": "20号",
+          "photo": "images/SHP/players/20.webp"
+        },
+        {
+          "name": "奥斯卡·梅伦多·希门尼斯",
+          "role": "21号",
+          "photo": "images/SHP/players/21.webp"
+        },
+        {
+          "name": "李瑞龙",
+          "role": "24号",
+          "photo": "images/SHP/players/24.webp"
+        },
+        {
+          "name": "刘若钒",
+          "role": "26号",
+          "photo": "images/SHP/players/26.webp"
+        },
+        {
+          "name": "温钧翔",
+          "role": "35号",
+          "photo": "images/SHP/players/35.webp"
+        },
+        {
+          "name": "张俊杰",
+          "role": "37号",
+          "photo": "images/SHP/players/37.webp"
+        },
+        {
+          "name": "崔峻诚",
+          "role": "46号",
+          "photo": "images/SHP/players/46.webp"
+        },
+        {
+          "name": "李智良",
+          "role": "53号",
+          "photo": "images/SHP/players/53.webp"
+        },
+        {
+          "name": "王东承",
+          "role": "54号",
+          "photo": "images/SHP/players/54.webp"
+        },
+        {
+          "name": "张宇航",
+          "role": "55号",
+          "photo": "images/SHP/players/55.webp"
+        },
+        {
+          "name": "曹哲哲",
+          "role": "58号",
+          "photo": "images/SHP/players/58.webp"
+        }
+      ],
+      "coachPhoto": "images/SHP/coach.webp"
+    },
+    {
+      "id": "HEN",
+      "name": "河南队",
+      "coach": "丹尼尔·拉莫斯",
+      "primary": "#b92039",
+      "deep": "#620c1c",
+      "formation": "4-3-3",
+      "starters": [
+        {
+          "number": 18,
+          "name": "王国明",
+          "flag": "CN",
+          "photo": "images/HEN/players/18.webp"
+        },
+        {
+          "number": 22,
+          "name": "黄锐烽",
+          "flag": "CN",
+          "photo": "images/HEN/players/22.webp"
+        },
+        {
+          "number": 2,
+          "name": "迈达纳",
+          "flag": "BR",
+          "photo": "images/HEN/players/02.webp"
+        },
+        {
+          "number": 23,
+          "name": "卢卡斯·马亚",
+          "flag": "BR",
+          "photo": "images/HEN/players/23.webp"
+        },
+        {
+          "number": 4,
+          "name": "叶力江·什那尔",
+          "flag": "CN",
+          "photo": "images/HEN/players/04.webp"
+        },
+        {
+          "number": 10,
+          "name": "纳萨里奥",
+          "flag": "BR",
+          "photo": "images/HEN/players/10.webp"
+        },
+        {
+          "number": 21,
+          "name": "何超",
+          "flag": "CN",
+          "photo": "images/HEN/players/21.webp"
+        },
+        {
+          "number": 6,
+          "name": "王上源",
+          "flag": "CN",
+          "photo": "images/HEN/players/06.webp"
+        },
+        {
+          "number": 14,
+          "name": "姆布拉",
+          "flag": "ES"
+        },
+        {
+          "number": 9,
+          "name": "古斯塔沃",
+          "flag": "BR",
+          "photo": "images/HEN/players/09.webp"
+        },
+        {
+          "number": 7,
+          "name": "钟义浩",
+          "flag": "CN",
+          "photo": "images/HEN/players/07.webp"
+        }
+      ],
+      "bench": [
+        {
+          "number": 33,
+          "name": "史成龙",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/HEN/players/33.webp"
+        },
+        {
+          "number": 3,
+          "name": "周缘德",
+          "flag": "CN",
+          "photo": "images/HEN/players/03.webp"
+        },
+        {
+          "number": 5,
+          "name": "刘家辉",
+          "flag": "CN",
+          "photo": "images/HEN/players/05.webp"
+        },
+        {
+          "number": 11,
+          "name": "乃比江·莫合买提",
+          "flag": "CN",
+          "photo": "images/HEN/players/11.webp"
+        },
+        {
+          "number": 13,
+          "name": "阿卜杜肉苏力·阿不都拉木",
+          "flag": "CN",
+          "photo": "images/HEN/players/13.webp"
+        },
+        {
+          "number": 15,
+          "name": "阿布拉汗·哈力克",
+          "flag": "CN",
+          "photo": "images/HEN/players/15.webp"
+        },
+        {
+          "number": 16,
+          "name": "杨阔",
+          "flag": "CN",
+          "photo": "images/HEN/players/16.webp"
+        },
+        {
+          "number": 19,
+          "name": "徐浩峰",
+          "flag": "CN"
+        },
+        {
+          "number": 24,
+          "name": "尹聪耀",
+          "flag": "CN",
+          "photo": "images/HEN/players/24.webp"
+        },
+        {
+          "number": 25,
+          "name": "杨意林",
+          "flag": "CN",
+          "photo": "images/HEN/players/25.webp"
+        },
+        {
+          "number": 27,
+          "name": "刘易鑫",
+          "flag": "CN",
+          "photo": "images/HEN/players/27.webp"
+        },
+        {
+          "number": 39,
+          "name": "艾克拜尔·吾斯曼",
+          "flag": "CN",
+          "photo": "images/HEN/players/39.webp"
+        }
+      ],
+      "coachFlag": "PT",
+      "crestSource": "https://343.info/crests/hen.png",
+      "crest": "images/HEN/crest.png",
+      "otherPortraits": [
+        {
+          "name": "佩德罗·马拉尼昂",
+          "role": "08号",
+          "photo": "images/HEN/players/08.webp"
+        },
+        {
+          "name": "王金帅",
+          "role": "17号",
+          "photo": "images/HEN/players/17.webp"
+        },
+        {
+          "name": "徐嘉敏",
+          "role": "26号",
+          "photo": "images/HEN/players/26.webp"
+        },
+        {
+          "name": "杜长杰",
+          "role": "28号",
+          "photo": "images/HEN/players/28.webp"
+        },
+        {
+          "name": "郑达伦",
+          "role": "29号",
+          "photo": "images/HEN/players/29.webp"
+        },
+        {
+          "name": "范绪林",
+          "role": "30号",
+          "photo": "images/HEN/players/30.webp"
+        },
+        {
+          "name": "翟明旺",
+          "role": "40号",
+          "photo": "images/HEN/players/40.webp"
+        },
+        {
+          "name": "王超辉",
+          "role": "41号",
+          "photo": "images/HEN/players/41.webp"
+        },
+        {
+          "name": "陈翰阳",
+          "role": "45号",
+          "photo": "images/HEN/players/45.webp"
+        },
+        {
+          "name": "任明皓",
+          "role": "46号",
+          "photo": "images/HEN/players/46.webp"
+        }
+      ],
+      "coachPhoto": "images/HEN/coach.webp"
+    },
+    {
+      "id": "ZHE",
+      "name": "浙江队",
+      "coach": "罗斯·阿洛伊西",
+      "primary": "#068456",
+      "deep": "#03432f",
+      "formation": "4-2-3-1",
+      "starters": [
+        {
+          "number": 33,
+          "name": "赵博",
+          "flag": "CN",
+          "photo": "images/ZHE/players/33.webp"
+        },
+        {
+          "number": 16,
+          "name": "童磊",
+          "flag": "CN",
+          "photo": "images/ZHE/players/16.webp"
+        },
+        {
+          "number": 5,
+          "name": "刘浩帆",
+          "flag": "CN",
+          "photo": "images/ZHE/players/05.webp"
+        },
+        {
+          "number": 36,
+          "name": "卢卡斯",
+          "flag": "BR",
+          "photo": "images/ZHE/players/36.webp"
+        },
+        {
+          "number": 26,
+          "name": "孙国文",
+          "flag": "CN",
+          "photo": "images/ZHE/players/26.webp"
+        },
+        {
+          "number": 22,
+          "name": "程进",
+          "flag": "CN",
+          "photo": "images/ZHE/players/22.webp"
+        },
+        {
+          "number": 4,
+          "name": "朴镇燮",
+          "flag": "KR",
+          "photo": "images/ZHE/players/04.webp"
+        },
+        {
+          "number": 10,
+          "name": "托利奇",
+          "flag": "HR",
+          "photo": "images/ZHE/players/10.webp"
+        },
+        {
+          "number": 28,
+          "name": "米特里策",
+          "flag": "RO",
+          "photo": "images/ZHE/players/28.webp"
+        },
+        {
+          "number": 11,
+          "name": "王钰栋",
+          "flag": "CN",
+          "photo": "images/ZHE/players/11.webp"
+        },
+        {
+          "number": 23,
+          "name": "瓜里拉帕",
+          "flag": "VE"
+        }
+      ],
+      "bench": [
+        {
+          "number": 1,
+          "name": "董春雨",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/ZHE/players/01.webp"
+        },
+        {
+          "number": 32,
+          "name": "霍深坪",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/ZHE/players/32.webp"
+        },
+        {
+          "number": 6,
+          "name": "鲍盛鑫",
+          "flag": "CN",
+          "photo": "images/ZHE/players/06.webp"
+        },
+        {
+          "number": 7,
+          "name": "陶强龙",
+          "flag": "CN",
+          "photo": "images/ZHE/players/07.webp"
+        },
+        {
+          "number": 8,
+          "name": "钱杰给",
+          "flag": "CN",
+          "photo": "images/ZHE/players/08.webp"
+        },
+        {
+          "number": 9,
+          "name": "高迪",
+          "flag": "CN",
+          "photo": "images/ZHE/players/09.webp"
+        },
+        {
+          "number": 14,
+          "name": "吴伟",
+          "flag": "CN",
+          "photo": "images/ZHE/players/14.webp"
+        },
+        {
+          "number": 17,
+          "name": "汪士钦",
+          "flag": "CN",
+          "photo": "images/ZHE/players/17.webp"
+        },
+        {
+          "number": 18,
+          "name": "方昊",
+          "flag": "CN",
+          "photo": "images/ZHE/players/18.webp"
+        },
+        {
+          "number": 25,
+          "name": "徐俊驰",
+          "flag": "CN",
+          "photo": "images/ZHE/players/25.webp"
+        },
+        {
+          "number": 29,
+          "name": "张佳祺",
+          "flag": "CN",
+          "photo": "images/ZHE/players/29.webp"
+        },
+        {
+          "number": 38,
+          "name": "张瑷晖",
+          "flag": "CN",
+          "photo": "images/ZHE/players/38.webp"
+        }
+      ],
+      "coachFlag": "AU",
+      "crestSource": "https://343.info/crests/zj.png",
+      "crest": "images/ZHE/crest.png",
+      "otherPortraits": [
+        {
+          "name": "王瑒",
+          "role": "03号",
+          "photo": "images/ZHE/players/03.webp"
+        },
+        {
+          "name": "麻皓齐",
+          "role": "13号",
+          "photo": "images/ZHE/players/13.webp"
+        },
+        {
+          "name": "宁方泽",
+          "role": "20号",
+          "photo": "images/ZHE/players/20.webp"
+        },
+        {
+          "name": "钱远帆",
+          "role": "21号",
+          "photo": "images/ZHE/players/21.webp"
+        },
+        {
+          "name": "赵培成",
+          "role": "24号",
+          "photo": "images/ZHE/players/24.webp"
+        },
+        {
+          "name": "费利佩·卡多索",
+          "role": "27号",
+          "photo": "images/ZHE/players/27.webp"
+        },
+        {
+          "name": "王鹏博",
+          "role": "34号",
+          "photo": "images/ZHE/players/34.webp"
+        },
+        {
+          "name": "周文涛",
+          "role": "40号",
+          "photo": "images/ZHE/players/40.webp"
+        },
+        {
+          "name": "姜宇轩",
+          "role": "41号",
+          "photo": "images/ZHE/players/41.webp"
+        },
+        {
+          "name": "王严彬",
+          "role": "47号",
+          "photo": "images/ZHE/players/47.webp"
+        }
+      ],
+      "coachPhoto": "images/ZHE/coach.webp"
+    },
+    {
+      "id": "QDX",
+      "name": "青岛西海岸",
+      "coach": "郑智",
+      "primary": "#bf8a0c",
+      "deep": "#805309",
+      "formation": "4-4-1-1",
+      "starters": [
+        {
+          "number": 16,
+          "name": "李昊",
+          "flag": "CN",
+          "photo": "images/QDX/players/16.webp"
+        },
+        {
+          "number": 13,
+          "name": "宋浩宇",
+          "flag": "CN"
+        },
+        {
+          "number": 5,
+          "name": "梅米舍维奇",
+          "flag": "BA",
+          "photo": "images/QDX/players/05.webp"
+        },
+        {
+          "number": 15,
+          "name": "王鹏",
+          "flag": "CN",
+          "photo": "images/QDX/players/15.webp"
+        },
+        {
+          "number": 20,
+          "name": "何龙海",
+          "flag": "CN",
+          "photo": "images/QDX/players/20.webp"
+        },
+        {
+          "number": 45,
+          "name": "刘小龙",
+          "flag": "CN"
+        },
+        {
+          "number": 23,
+          "name": "雷森德",
+          "flag": "BR"
+        },
+        {
+          "number": 30,
+          "name": "杨展彭",
+          "flag": "CN",
+          "photo": "images/QDX/players/30.webp"
+        },
+        {
+          "number": 11,
+          "name": "戴维森",
+          "flag": "BR",
+          "photo": "images/QDX/players/11.webp"
+        },
+        {
+          "number": 18,
+          "name": "巴拉克",
+          "flag": "CN",
+          "photo": "images/QDX/players/18.webp"
+        },
+        {
+          "number": 9,
+          "name": "阿齐兹",
+          "flag": "GH",
+          "photo": "images/QDX/players/09.webp"
+        }
+      ],
+      "bench": [
+        {
+          "number": 26,
+          "name": "刘世博",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/QDX/players/26.webp"
+        },
+        {
+          "number": 57,
+          "name": "戚秉宇",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/QDX/players/57.webp"
+        },
+        {
+          "number": 3,
+          "name": "赵宏略",
+          "flag": "CN",
+          "photo": "images/QDX/players/03.webp"
+        },
+        {
+          "number": 19,
+          "name": "董宇",
+          "flag": "CN",
+          "photo": "images/QDX/players/19.webp"
+        },
+        {
+          "number": 32,
+          "name": "丁海峰",
+          "flag": "CN",
+          "photo": "images/QDX/players/32.webp"
+        },
+        {
+          "number": 33,
+          "name": "刘致成",
+          "flag": "CN",
+          "photo": "images/QDX/players/33.webp"
+        },
+        {
+          "number": 36,
+          "name": "孙捷",
+          "flag": "CN",
+          "photo": "images/QDX/players/36.webp"
+        },
+        {
+          "number": 21,
+          "name": "孟敬朝",
+          "flag": "CN",
+          "photo": "images/QDX/players/21.webp"
+        },
+        {
+          "number": 17,
+          "name": "王镡幼",
+          "flag": "CN"
+        },
+        {
+          "number": 27,
+          "name": "艾菲尔丁",
+          "flag": "CN",
+          "photo": "images/QDX/players/27.webp",
+          "photoName": "艾菲尔丁·艾斯卡尔"
+        },
+        {
+          "number": 29,
+          "name": "贾伟伟",
+          "flag": "CN",
+          "photo": "images/QDX/players/29.webp"
+        },
+        {
+          "number": 58,
+          "name": "方海洋",
+          "flag": "CN"
+        }
+      ],
+      "coachFlag": "CN",
+      "crestSource": "https://343.info/crests/qdx.png",
+      "crest": "images/QDX/crest.png",
+      "otherPortraits": [
+        {
+          "name": "布鲁诺",
+          "role": "02号",
+          "photo": "images/QDX/players/02.webp"
+        },
+        {
+          "name": "艾力尼扎尔·罗合曼",
+          "role": "04号",
+          "photo": "images/QDX/players/04.webp"
+        },
+        {
+          "name": "金世明",
+          "role": "06号",
+          "photo": "images/QDX/players/06.webp"
+        },
+        {
+          "name": "张修维",
+          "role": "08号",
+          "photo": "images/QDX/players/08.webp"
+        },
+        {
+          "name": "内尔松卢斯",
+          "role": "10号",
+          "photo": "images/QDX/players/10.webp"
+        },
+        {
+          "name": "王庚睿",
+          "role": "22号",
+          "photo": "images/QDX/players/22.webp"
+        },
+        {
+          "name": "彭欣力",
+          "role": "25号",
+          "photo": "images/QDX/players/25.webp"
+        },
+        {
+          "name": "张呈栋",
+          "role": "28号",
+          "photo": "images/QDX/players/28.webp"
+        },
+        {
+          "name": "谢初筠",
+          "role": "31号",
+          "photo": "images/QDX/players/31.webp"
+        },
+        {
+          "name": "南松",
+          "role": "35号",
+          "photo": "images/QDX/players/35.webp"
+        },
+        {
+          "name": "东航",
+          "role": "37号",
+          "photo": "images/QDX/players/37.webp"
+        },
+        {
+          "name": "张伯煊",
+          "role": "47号",
+          "photo": "images/QDX/players/47.webp"
+        },
+        {
+          "name": "王梓权",
+          "role": "60号",
+          "photo": "images/QDX/players/60.webp"
+        }
+      ],
+      "coachPhoto": "images/QDX/coach.webp"
+    },
+    {
+      "id": "WHT",
+      "name": "武汉三镇",
+      "coach": "本杰明·莫拉",
+      "primary": "#1c61b3",
+      "deep": "#172f63",
+      "formation": "3-4-3",
+      "starters": [
+        {
+          "number": 22,
+          "name": "方镜淇",
+          "flag": "CN",
+          "photo": "images/WHT/players/22.webp"
+        },
+        {
+          "number": 2,
+          "name": "贺惯",
+          "flag": "CN",
+          "photo": "images/WHT/players/02.webp"
+        },
+        {
+          "number": 3,
+          "name": "亚姆卡姆",
+          "flag": "CM"
+        },
+        {
+          "number": 28,
+          "name": "王毅",
+          "flag": "CN",
+          "photo": "images/WHT/players/28.webp"
+        },
+        {
+          "number": 23,
+          "name": "明天",
+          "flag": "CN",
+          "photo": "images/WHT/players/23.webp"
+        },
+        {
+          "number": 21,
+          "name": "熊继政",
+          "flag": "CN",
+          "photo": "images/WHT/players/21.webp"
+        },
+        {
+          "number": 20,
+          "name": "阿德里亚诺",
+          "flag": "BR",
+          "photo": "images/WHT/players/20.webp"
+        },
+        {
+          "number": 15,
+          "name": "陈哲超",
+          "flag": "CN",
+          "photo": "images/WHT/players/15.webp"
+        },
+        {
+          "number": 24,
+          "name": "姜利勋",
+          "flag": "CN",
+          "photo": "images/WHT/players/24.webp"
+        },
+        {
+          "number": 9,
+          "name": "郑浩乾",
+          "flag": "CN",
+          "photo": "images/WHT/players/09.webp"
+        },
+        {
+          "number": 10,
+          "name": "贝维斯",
+          "flag": "GP",
+          "photo": "images/WHT/players/10.webp"
+        }
+      ],
+      "bench": [
+        {
+          "number": 31,
+          "name": "郭嘉宇",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/WHT/players/31.webp"
+        },
+        {
+          "number": 5,
+          "name": "李申圆",
+          "flag": "CN",
+          "photo": "images/WHT/players/05.webp"
+        },
+        {
+          "number": 35,
+          "name": "余田乐",
+          "flag": "CN",
+          "photo": "images/WHT/players/35.webp"
+        },
+        {
+          "number": 37,
+          "name": "王康",
+          "flag": "CN",
+          "photo": "images/WHT/players/37.webp"
+        },
+        {
+          "number": 6,
+          "name": "龙威",
+          "flag": "CN",
+          "photo": "images/WHT/players/06.webp"
+        },
+        {
+          "number": 8,
+          "name": "汪晋贤",
+          "flag": "CN",
+          "photo": "images/WHT/players/08.webp"
+        },
+        {
+          "number": 12,
+          "name": "廖承坚",
+          "flag": "CN",
+          "photo": "images/WHT/players/12.webp"
+        },
+        {
+          "number": 13,
+          "name": "郑凯木",
+          "flag": "CN",
+          "photo": "images/WHT/players/13.webp"
+        },
+        {
+          "number": 17,
+          "name": "哈力提·阿不都艾尼",
+          "flag": "CN",
+          "photo": "images/WHT/players/17.webp"
+        },
+        {
+          "number": 30,
+          "name": "钟晋宝",
+          "flag": "CN",
+          "photo": "images/WHT/players/30.webp"
+        },
+        {
+          "number": 14,
+          "name": "夏晓曦",
+          "flag": "CN"
+        },
+        {
+          "number": 29,
+          "name": "卡迪斯",
+          "flag": "VE",
+          "photo": "images/WHT/players/29.webp"
+        }
+      ],
+      "coachFlag": "MX",
+      "crestSource": "https://343.info/crests/whz.png",
+      "crest": "images/WHT/crest.png",
+      "otherPortraits": [
+        {
+          "name": "何鉴秋",
+          "role": "01号",
+          "photo": "images/WHT/players/01.webp"
+        },
+        {
+          "name": "徐浩峰",
+          "role": "04号",
+          "photo": "images/WHT/players/04.webp"
+        },
+        {
+          "name": "绍尔",
+          "role": "07号",
+          "photo": "images/WHT/players/07.webp"
+        },
+        {
+          "name": "李昂",
+          "role": "11号",
+          "photo": "images/WHT/players/11.webp"
+        },
+        {
+          "name": "闵紫曦",
+          "role": "16号",
+          "photo": "images/WHT/players/16.webp"
+        },
+        {
+          "name": "张晓彬",
+          "role": "18号",
+          "photo": "images/WHT/players/18.webp"
+        },
+        {
+          "name": "刘奕鸣",
+          "role": "19号",
+          "photo": "images/WHT/players/19.webp"
+        },
+        {
+          "name": "夏子豪",
+          "role": "27号",
+          "photo": "images/WHT/players/27.webp"
+        },
+        {
+          "name": "刘彬彬",
+          "role": "33号",
+          "photo": "images/WHT/players/33.webp"
+        },
+        {
+          "name": "洛泰",
+          "role": "50号",
+          "photo": "images/WHT/players/50.webp"
+        },
+        {
+          "name": "徐正鹏",
+          "role": "54号",
+          "photo": "images/WHT/players/54.webp"
+        },
+        {
+          "name": "李子豪",
+          "role": "55号",
+          "photo": "images/WHT/players/55.webp"
+        }
+      ]
+    },
+    {
+      "id": "BJG",
+      "name": "北京国安",
+      "coach": "尼克·蒙哥马利",
+      "primary": "#078644",
+      "deep": "#00452d",
+      "formation": "4-4-2",
+      "starters": [
+        {
+          "number": 34,
+          "name": "侯森",
+          "flag": "CN",
+          "photo": "images/BJG/players/34.webp"
+        },
+        {
+          "number": 27,
+          "name": "王刚",
+          "flag": "CN",
+          "photo": "images/BJG/players/27.webp"
+        },
+        {
+          "number": 24,
+          "name": "阿不都海米提·阿不都格尼",
+          "flag": "CN",
+          "photo": "images/BJG/players/24.webp"
+        },
+        {
+          "number": 5,
+          "name": "拉莫斯",
+          "flag": "PT",
+          "photo": "images/BJG/players/05.webp"
+        },
+        {
+          "number": 47,
+          "name": "邓捷夫",
+          "flag": "CN",
+          "photo": "images/BJG/players/47.webp"
+        },
+        {
+          "number": 20,
+          "name": "恩科洛洛",
+          "flag": "FR",
+          "photo": "images/BJG/players/20.webp"
+        },
+        {
+          "number": 7,
+          "name": "塞尔吉尼奥",
+          "flag": "CN",
+          "photo": "images/BJG/players/07.webp"
+        },
+        {
+          "number": 8,
+          "name": "孔特",
+          "flag": "ML",
+          "photo": "images/BJG/players/08.webp"
+        },
+        {
+          "number": 11,
+          "name": "林良铭",
+          "flag": "CN",
+          "photo": "images/BJG/players/11.webp"
+        },
+        {
+          "number": 29,
+          "name": "法比奥",
+          "flag": "AO",
+          "photo": "images/BJG/players/29.webp"
+        },
+        {
+          "number": 9,
+          "name": "张玉宁",
+          "flag": "CN",
+          "photo": "images/BJG/players/09.webp"
+        }
+      ],
+      "bench": [
+        {
+          "number": 39,
+          "name": "张健智",
+          "gk": true,
+          "flag": "CN"
+        },
+        {
+          "number": 2,
+          "name": "吴少聪",
+          "flag": "CN"
+        },
+        {
+          "number": 6,
+          "name": "池忠国",
+          "flag": "CN",
+          "photo": "images/BJG/players/06.webp"
+        },
+        {
+          "number": 10,
+          "name": "张稀哲",
+          "flag": "CN",
+          "photo": "images/BJG/players/10.webp"
+        },
+        {
+          "number": 16,
+          "name": "冯博轩",
+          "flag": "CN"
+        },
+        {
+          "number": 18,
+          "name": "王禹",
+          "flag": "CN",
+          "photo": "images/BJG/players/18.webp"
+        },
+        {
+          "number": 26,
+          "name": "柏杨",
+          "flag": "CN",
+          "photo": "images/BJG/players/26.webp"
+        },
+        {
+          "number": 30,
+          "name": "范双杰",
+          "flag": "CN",
+          "photo": "images/BJG/players/30.webp"
+        },
+        {
+          "number": 35,
+          "name": "江文豪",
+          "flag": "CN"
+        },
+        {
+          "number": 36,
+          "name": "贾非凡",
+          "flag": "CN",
+          "photo": "images/BJG/players/36.webp"
+        },
+        {
+          "number": 37,
+          "name": "曹永竞",
+          "flag": "CN",
+          "photo": "images/BJG/players/37.webp"
+        },
+        {
+          "number": 38,
+          "name": "魏家傲",
+          "flag": "CN"
+        }
+      ],
+      "coachFlag": "GB-SCT",
+      "crestSource": "https://343.info/crests/bjg.png",
+      "crest": "images/BJG/crest.png",
+      "otherPortraits": [
+        {
+          "name": "何宇鹏",
+          "role": "03号",
+          "photo": "images/BJG/players/03.webp"
+        },
+        {
+          "name": "李磊",
+          "role": "04号",
+          "photo": "images/BJG/players/04.webp"
+        },
+        {
+          "name": "卢彤鋆",
+          "role": "14号",
+          "photo": "images/BJG/players/14.webp"
+        },
+        {
+          "name": "杨立瑜",
+          "role": "17号",
+          "photo": "images/BJG/players/17.webp"
+        },
+        {
+          "name": "茹子楠",
+          "role": "21号",
+          "photo": "images/BJG/players/21.webp"
+        },
+        {
+          "name": "韩佳奇",
+          "role": "22号",
+          "photo": "images/BJG/players/22.webp"
+        },
+        {
+          "name": "达万",
+          "role": "23号",
+          "photo": "images/BJG/players/23.webp"
+        },
+        {
+          "name": "斯帕吉奇",
+          "role": "25号",
+          "photo": "images/BJG/players/25.webp"
+        },
+        {
+          "name": "刘邵子洋",
+          "role": "31号",
+          "photo": "images/BJG/players/31.webp"
+        },
+        {
+          "name": "王思泽",
+          "role": "32号",
+          "photo": "images/BJG/players/32.webp"
+        },
+        {
+          "name": "努尔艾力·阿巴斯",
+          "role": "33号",
+          "photo": "images/BJG/players/33.webp"
+        },
+        {
+          "name": "程熙",
+          "role": "41号",
+          "photo": "images/BJG/players/41.webp"
+        },
+        {
+          "name": "夏晓雨",
+          "role": "43号",
+          "photo": "images/BJG/players/43.webp"
+        },
+        {
+          "name": "张昊冉",
+          "role": "50号",
+          "photo": "images/BJG/players/50.webp"
+        },
+        {
+          "name": "罗子祥",
+          "role": "55号",
+          "photo": "images/BJG/players/55.webp"
+        },
+        {
+          "name": "刘俊泽",
+          "role": "57号",
+          "photo": "images/BJG/players/57.webp"
+        },
+        {
+          "name": "蒋子承",
+          "role": "58号",
+          "photo": "images/BJG/players/58.webp"
+        },
+        {
+          "name": "陈康悦",
+          "role": "59号",
+          "photo": "images/BJG/players/59.webp"
+        }
+      ],
+      "coachPhoto": "images/BJG/coach.webp"
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "version": 1,
+  "labels": {
+    "bench": "替补名单",
+    "coach": "主教练",
+    "captain": "C"
+  },
+  "visual": {
+    "texture": 74,
+    "shadow": 55,
+    "flagWidth": 48,
+    "perspective": 80,
+    "showCoach": true,
+    "showFormation": true
+  },
+  "timing": {
+    "intro": 4.6,
+    "group": 4.4,
+    "board": 6,
+    "transition": 1.24,
+    "stagger": 0.23
+  },
+  "teams": [
+    {
+      "name": "山东泰山",
+      "short": "TSFC",
+      "primary": "#fe8040",
+      "deep": "#412bee",
+      "gradientAngle": 45,
+      "ink": "#fe8040",
+      "crest": "images/SDT/custom-crest.webp",
+      "coach": {
+        "first": "",
+        "last": "唐田",
+        "flag": "CN",
+        "photo": "images/SDT/coach.webp",
+        "zoom": 1,
+        "y": 0
+      },
+      "rows": [
+        {
+          "label": "Goalkeeper",
+          "players": [
+            {
+              "first": "",
+              "last": "王大雷",
+              "flag": "CN",
+              "photo": "images/SDT/players/14.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 14,
+              "captain": false
+            }
+          ]
+        },
+        {
+          "label": "Defenders",
+          "players": [
+            {
+              "first": "",
+              "last": "彭啸",
+              "flag": "CN",
+              "photo": "images/SDT/players/03.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 3,
+              "captain": false
+            },
+            {
+              "first": "",
+              "last": "阿尔瓦罗",
+              "flag": "PT",
+              "photo": "images/SDT/players/23.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 23,
+              "captain": false
+            },
+            {
+              "first": "",
+              "last": "刘洋",
+              "flag": "CN",
+              "photo": "images/SDT/players/11.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 11,
+              "captain": false
+            }
+          ]
+        },
+        {
+          "label": "Midfielders",
+          "players": [
+            {
+              "first": "",
+              "last": "谢文能",
+              "flag": "CN",
+              "photo": "images/SDT/players/07.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 7,
+              "captain": false
+            },
+            {
+              "first": "",
+              "last": "李源一",
+              "flag": "CN",
+              "photo": "images/SDT/players/22.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 22,
+              "captain": false
+            },
+            {
+              "first": "",
+              "last": "马德鲁加",
+              "flag": "BR",
+              "photo": "images/SDT/players/08.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 8,
+              "captain": false
+            },
+            {
+              "first": "",
+              "last": "陈蒲",
+              "flag": "CN",
+              "photo": "images/SDT/players/29.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 29,
+              "captain": false
+            }
+          ]
+        },
+        {
+          "label": "Forwards",
+          "players": [
+            {
+              "first": "",
+              "last": "克雷桑",
+              "flag": "BR",
+              "photo": "images/SDT/players/09.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 9,
+              "captain": true
+            },
+            {
+              "first": "",
+              "last": "泽卡",
+              "flag": "BR",
+              "photo": "images/SDT/players/19.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 19,
+              "captain": false
+            },
+            {
+              "first": "",
+              "last": "卡扎伊什维利",
+              "flag": "GE",
+              "photo": "images/SDT/players/10.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 10,
+              "captain": false
+            }
+          ]
+        }
+      ],
+      "bench": [
+        {
+          "number": 1,
+          "first": "",
+          "last": "于金永",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/SDT/players/01.webp",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 2,
+          "first": "",
+          "last": "杨瑞琦",
+          "gk": false,
+          "flag": "CN",
+          "photo": "images/SDT/players/02.webp",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 6,
+          "first": "",
+          "last": "王彤",
+          "gk": false,
+          "flag": "CN",
+          "photo": "images/SDT/players/06.webp",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 17,
+          "first": "",
+          "last": "李小恒",
+          "gk": false,
+          "flag": "HK",
+          "photo": "images/SDT/players/17.webp",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 28,
+          "first": "",
+          "last": "买乌郎-米吉提",
+          "gk": false,
+          "flag": "CN",
+          "photo": "images/SDT/players/28.webp",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 32,
+          "first": "",
+          "last": "孙启航",
+          "gk": true,
+          "flag": "CN",
+          "photo": "images/SDT/players/32.webp",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 33,
+          "first": "",
+          "last": "高准翼",
+          "gk": false,
+          "flag": "CN",
+          "photo": "images/SDT/players/33.webp",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 34,
+          "first": "",
+          "last": "尹嘉熙",
+          "gk": false,
+          "flag": "CN",
+          "photo": "images/SDT/players/34.webp",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 35,
+          "first": "",
+          "last": "黄政宇",
+          "gk": false,
+          "flag": "CN",
+          "photo": "images/SDT/players/35.webp",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 36,
+          "first": "",
+          "last": "刘琪伟",
+          "flag": "CN",
+          "gk": true,
+          "photo": "images/SDT/players/36.webp",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 38,
+          "first": "",
+          "last": "依木兰-麦麦提",
+          "flag": "CN",
+          "gk": false,
+          "photo": "images/SDT/players/38.webp",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        }
+      ],
+      "boardColor": "#ececed",
+      "cslId": "SDT",
+      "nationalityVersion": 1
+    },
+    {
+      "name": "成都蓉城",
+      "short": "CDFC",
+      "primary": "#c9151d",
+      "deep": "#450306",
+      "gradientAngle": 45,
+      "ink": "#c9151d",
+      "crest": "images/CDR/custom-crest.webp",
+      "coach": {
+        "first": "约翰",
+        "last": "阿洛伊西",
+        "flag": "AU",
+        "photo": "images/CDR/coach.webp",
+        "zoom": 1,
+        "y": 0
+      },
+      "rows": [
+        {
+          "label": "Goalkeeper",
+          "players": [
+            {
+              "first": "",
+              "last": "刘殿座",
+              "flag": "CN",
+              "photo": "images/CDR/players/32.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 32,
+              "captain": false
+            }
+          ]
+        },
+        {
+          "label": "Defenders",
+          "players": [
+            {
+              "first": "",
+              "last": "贺一然",
+              "flag": "CN",
+              "photo": "images/CDR/players/04.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 4,
+              "captain": false
+            },
+            {
+              "first": "",
+              "last": "索罗金",
+              "flag": "RU",
+              "photo": "images/CDR/players/28.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 28,
+              "captain": false
+            },
+            {
+              "first": "",
+              "last": "韩鹏飞",
+              "flag": "CN",
+              "photo": "images/CDR/players/18.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 18,
+              "captain": false
+            },
+            {
+              "first": "",
+              "last": "胡荷韬",
+              "flag": "CN",
+              "photo": "images/CDR/players/02.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 2,
+              "captain": false
+            }
+          ]
+        },
+        {
+          "label": "Midfielders",
+          "players": [
+            {
+              "first": "",
+              "last": "杨明洋",
+              "flag": "CN",
+              "photo": "images/CDR/players/16.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 16,
+              "captain": false
+            },
+            {
+              "first": "",
+              "last": "罗慕洛",
+              "flag": "BR",
+              "photo": "images/CDR/players/10.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 10,
+              "captain": true
+            },
+            {
+              "first": "",
+              "last": "马特乌斯-茹萨",
+              "flag": "BR",
+              "photo": "images/CDR/players/05.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 5,
+              "captain": false
+            }
+          ]
+        },
+        {
+          "label": "Forwards",
+          "players": [
+            {
+              "first": "",
+              "last": "拜合拉木-阿不都外力",
+              "flag": "CN",
+              "photo": "images/CDR/players/27.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 27,
+              "captain": false
+            },
+            {
+              "first": "",
+              "last": "费利佩",
+              "flag": "BR",
+              "photo": "images/CDR/players/09.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 9,
+              "captain": false
+            },
+            {
+              "first": "",
+              "last": "韦林顿-席尔瓦",
+              "flag": "BR",
+              "photo": "images/CDR/players/11.webp",
+              "zoom": 1,
+              "y": 0,
+              "number": 11,
+              "captain": false
+            }
+          ]
+        }
+      ],
+      "bench": [
+        {
+          "number": 1,
+          "first": "",
+          "last": "蹇韬",
+          "gk": true,
+          "flag": "CN",
+          "photo": "",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 6,
+          "first": "",
+          "last": "冯卓毅",
+          "gk": false,
+          "flag": "CN",
+          "photo": "",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 15,
+          "first": "",
+          "last": "冉伟枫",
+          "gk": true,
+          "flag": "CN",
+          "photo": "",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 17,
+          "first": "",
+          "last": "王东升",
+          "gk": false,
+          "flag": "CN",
+          "photo": "",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 19,
+          "first": "",
+          "last": "董岩鋒",
+          "gk": false,
+          "flag": "CN",
+          "photo": "",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 20,
+          "first": "",
+          "last": "王子铭",
+          "gk": false,
+          "flag": "CN",
+          "photo": "",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 22,
+          "first": "",
+          "last": "李杨",
+          "gk": false,
+          "flag": "CN",
+          "photo": "",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 23,
+          "first": "",
+          "last": "廖力生",
+          "gk": false,
+          "flag": "CN",
+          "photo": "",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 25,
+          "first": "",
+          "last": "木热合买提江-莫扎帕",
+          "gk": false,
+          "flag": "CN",
+          "photo": "",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 29,
+          "first": "",
+          "last": "木塔力普-依明卡日",
+          "flag": "CN",
+          "gk": false,
+          "photo": "",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 39,
+          "first": "",
+          "last": "甘超",
+          "flag": "CN",
+          "gk": false,
+          "photo": "",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        },
+        {
+          "number": 58,
+          "first": "",
+          "last": "廖荣祥",
+          "flag": "CN",
+          "gk": false,
+          "photo": "",
+          "zoom": 1,
+          "y": 0,
+          "captain": false
+        }
+      ],
+      "boardColor": "#ececed",
+      "cslId": "CDR",
+      "nationalityVersion": 1
+    }
+  ]
+}

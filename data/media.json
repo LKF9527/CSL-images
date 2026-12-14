@@ -1,0 +1,1543 @@
+{
+  "artwork": {
+    "away-coach": "images/sample/away-coach.webp",
+    "away-crest": "images/sample/away-crest.webp",
+    "away-player": "images/sample/away-player.webp",
+    "away-player2": "images/sample/away-player2.webp",
+    "home-coach": "images/sample/home-coach.webp",
+    "home-crest": "images/sample/home-crest.webp",
+    "home-player": "images/sample/home-player.webp",
+    "home-player2": "images/sample/home-player2.webp",
+    "keeper": "images/sample/keeper.webp"
+  },
+  "flags": {
+    "AL": [
+      "阿尔巴尼亚",
+      "images/flags/AL.webp"
+    ],
+    "DZ": [
+      "阿尔及利亚",
+      "images/flags/DZ.webp"
+    ],
+    "AF": [
+      "阿富汗",
+      "images/flags/AF.webp"
+    ],
+    "AR": [
+      "阿根廷",
+      "images/flags/AR.webp"
+    ],
+    "AE": [
+      "阿拉伯联合酋长国",
+      "images/flags/AE.webp"
+    ],
+    "AW": [
+      "阿鲁巴",
+      "images/flags/AW.webp"
+    ],
+    "OM": [
+      "阿曼",
+      "images/flags/OM.webp"
+    ],
+    "AZ": [
+      "阿塞拜疆",
+      "images/flags/AZ.webp"
+    ],
+    "EG": [
+      "埃及",
+      "images/flags/EG.webp"
+    ],
+    "ET": [
+      "埃塞俄比亚",
+      "images/flags/ET.webp"
+    ],
+    "IE": [
+      "爱尔兰",
+      "images/flags/IE.webp"
+    ],
+    "EE": [
+      "爱沙尼亚",
+      "images/flags/EE.webp"
+    ],
+    "AD": [
+      "安道尔",
+      "images/flags/AD.webp"
+    ],
+    "AO": [
+      "安哥拉",
+      "images/flags/AO.webp"
+    ],
+    "AI": [
+      "安圭拉",
+      "images/flags/AI.webp"
+    ],
+    "AG": [
+      "安提瓜和巴布达",
+      "images/flags/AG.webp"
+    ],
+    "AT": [
+      "奥地利",
+      "images/flags/AT.webp"
+    ],
+    "AX": [
+      "奥兰群岛",
+      "images/flags/AX.webp"
+    ],
+    "AU": [
+      "澳大利亚",
+      "images/flags/AU.webp"
+    ],
+    "BB": [
+      "巴巴多斯",
+      "images/flags/BB.webp"
+    ],
+    "PG": [
+      "巴布亚新几内亚",
+      "images/flags/PG.webp"
+    ],
+    "BS": [
+      "巴哈马",
+      "images/flags/BS.webp"
+    ],
+    "PK": [
+      "巴基斯坦",
+      "images/flags/PK.webp"
+    ],
+    "PY": [
+      "巴拉圭",
+      "images/flags/PY.webp"
+    ],
+    "PS": [
+      "巴勒斯坦领土",
+      "images/flags/PS.webp"
+    ],
+    "BH": [
+      "巴林",
+      "images/flags/BH.webp"
+    ],
+    "PA": [
+      "巴拿马",
+      "images/flags/PA.webp"
+    ],
+    "BR": [
+      "巴西",
+      "images/flags/BR.webp"
+    ],
+    "BY": [
+      "白俄罗斯",
+      "images/flags/BY.webp"
+    ],
+    "BM": [
+      "百慕大",
+      "images/flags/BM.webp"
+    ],
+    "BG": [
+      "保加利亚",
+      "images/flags/BG.webp"
+    ],
+    "GB-NIR": [
+      "北爱尔兰",
+      "images/flags/GB-NIR.webp"
+    ],
+    "MP": [
+      "北马里亚纳群岛",
+      "images/flags/MP.webp"
+    ],
+    "MK": [
+      "北马其顿",
+      "images/flags/MK.webp"
+    ],
+    "BJ": [
+      "贝宁",
+      "images/flags/BJ.webp"
+    ],
+    "BE": [
+      "比利时",
+      "images/flags/BE.webp"
+    ],
+    "IS": [
+      "冰岛",
+      "images/flags/IS.webp"
+    ],
+    "PR": [
+      "波多黎各",
+      "images/flags/PR.webp"
+    ],
+    "PL": [
+      "波兰",
+      "images/flags/PL.webp"
+    ],
+    "BA": [
+      "波斯尼亚和黑塞哥维那",
+      "images/flags/BA.webp"
+    ],
+    "BO": [
+      "玻利维亚",
+      "images/flags/BO.webp"
+    ],
+    "BZ": [
+      "伯利兹",
+      "images/flags/BZ.webp"
+    ],
+    "BW": [
+      "博茨瓦纳",
+      "images/flags/BW.webp"
+    ],
+    "BT": [
+      "不丹",
+      "images/flags/BT.webp"
+    ],
+    "BF": [
+      "布基纳法索",
+      "images/flags/BF.webp"
+    ],
+    "BI": [
+      "布隆迪",
+      "images/flags/BI.webp"
+    ],
+    "BV": [
+      "布韦岛",
+      "images/flags/BV.webp"
+    ],
+    "KP": [
+      "朝鲜",
+      "images/flags/KP.webp"
+    ],
+    "GQ": [
+      "赤道几内亚",
+      "images/flags/GQ.webp"
+    ],
+    "DK": [
+      "丹麦",
+      "images/flags/DK.webp"
+    ],
+    "DE": [
+      "德国",
+      "images/flags/DE.webp"
+    ],
+    "TL": [
+      "东帝汶",
+      "images/flags/TL.webp"
+    ],
+    "TG": [
+      "多哥",
+      "images/flags/TG.webp"
+    ],
+    "DO": [
+      "多米尼加共和国",
+      "images/flags/DO.webp"
+    ],
+    "DM": [
+      "多米尼克",
+      "images/flags/DM.webp"
+    ],
+    "RU": [
+      "俄罗斯",
+      "images/flags/RU.webp"
+    ],
+    "EC": [
+      "厄瓜多尔",
+      "images/flags/EC.webp"
+    ],
+    "ER": [
+      "厄立特里亚",
+      "images/flags/ER.webp"
+    ],
+    "FR": [
+      "法国",
+      "images/flags/FR.webp"
+    ],
+    "FO": [
+      "法罗群岛",
+      "images/flags/FO.webp"
+    ],
+    "PF": [
+      "法属波利尼西亚",
+      "images/flags/PF.webp"
+    ],
+    "GF": [
+      "法属圭亚那",
+      "images/flags/GF.webp"
+    ],
+    "TF": [
+      "法属南部领地",
+      "images/flags/TF.webp"
+    ],
+    "MF": [
+      "法属圣马丁",
+      "images/flags/MF.webp"
+    ],
+    "VA": [
+      "梵蒂冈",
+      "images/flags/VA.webp"
+    ],
+    "PH": [
+      "菲律宾",
+      "images/flags/PH.webp"
+    ],
+    "FJ": [
+      "斐济",
+      "images/flags/FJ.webp"
+    ],
+    "FI": [
+      "芬兰",
+      "images/flags/FI.webp"
+    ],
+    "CV": [
+      "佛得角",
+      "images/flags/CV.webp"
+    ],
+    "FK": [
+      "福克兰群岛",
+      "images/flags/FK.webp"
+    ],
+    "GM": [
+      "冈比亚",
+      "images/flags/GM.webp"
+    ],
+    "CG": [
+      "刚果（布）",
+      "images/flags/CG.webp"
+    ],
+    "CD": [
+      "刚果（金）",
+      "images/flags/CD.webp"
+    ],
+    "CO": [
+      "哥伦比亚",
+      "images/flags/CO.webp"
+    ],
+    "CR": [
+      "哥斯达黎加",
+      "images/flags/CR.webp"
+    ],
+    "GD": [
+      "格林纳达",
+      "images/flags/GD.webp"
+    ],
+    "GL": [
+      "格陵兰",
+      "images/flags/GL.webp"
+    ],
+    "GE": [
+      "格鲁吉亚",
+      "images/flags/GE.webp"
+    ],
+    "GG": [
+      "根西岛",
+      "images/flags/GG.webp"
+    ],
+    "CU": [
+      "古巴",
+      "images/flags/CU.webp"
+    ],
+    "GP": [
+      "瓜德罗普",
+      "images/flags/GP.webp"
+    ],
+    "GU": [
+      "关岛",
+      "images/flags/GU.webp"
+    ],
+    "GY": [
+      "圭亚那",
+      "images/flags/GY.webp"
+    ],
+    "KZ": [
+      "哈萨克斯坦",
+      "images/flags/KZ.webp"
+    ],
+    "HT": [
+      "海地",
+      "images/flags/HT.webp"
+    ],
+    "KR": [
+      "韩国",
+      "images/flags/KR.webp"
+    ],
+    "NL": [
+      "荷兰",
+      "images/flags/NL.webp"
+    ],
+    "BQ": [
+      "荷属加勒比区",
+      "images/flags/BQ.webp"
+    ],
+    "SX": [
+      "荷属圣马丁",
+      "images/flags/SX.webp"
+    ],
+    "HM": [
+      "赫德岛和麦克唐纳群岛",
+      "images/flags/HM.webp"
+    ],
+    "ME": [
+      "黑山",
+      "images/flags/ME.webp"
+    ],
+    "HN": [
+      "洪都拉斯",
+      "images/flags/HN.webp"
+    ],
+    "KI": [
+      "基里巴斯",
+      "images/flags/KI.webp"
+    ],
+    "DJ": [
+      "吉布提",
+      "images/flags/DJ.webp"
+    ],
+    "KG": [
+      "吉尔吉斯斯坦",
+      "images/flags/KG.webp"
+    ],
+    "GN": [
+      "几内亚",
+      "images/flags/GN.webp"
+    ],
+    "GW": [
+      "几内亚比绍",
+      "images/flags/GW.webp"
+    ],
+    "CA": [
+      "加拿大",
+      "images/flags/CA.webp"
+    ],
+    "GH": [
+      "加纳",
+      "images/flags/GH.webp"
+    ],
+    "GA": [
+      "加蓬",
+      "images/flags/GA.webp"
+    ],
+    "KH": [
+      "柬埔寨",
+      "images/flags/KH.webp"
+    ],
+    "CZ": [
+      "捷克",
+      "images/flags/CZ.webp"
+    ],
+    "ZW": [
+      "津巴布韦",
+      "images/flags/ZW.webp"
+    ],
+    "CM": [
+      "喀麦隆",
+      "images/flags/CM.webp"
+    ],
+    "QA": [
+      "卡塔尔",
+      "images/flags/QA.webp"
+    ],
+    "KY": [
+      "开曼群岛",
+      "images/flags/KY.webp"
+    ],
+    "CC": [
+      "科科斯（基林）群岛",
+      "images/flags/CC.webp"
+    ],
+    "KM": [
+      "科摩罗",
+      "images/flags/KM.webp"
+    ],
+    "XK": [
+      "科索沃",
+      "images/flags/XK.webp"
+    ],
+    "CI": [
+      "科特迪瓦",
+      "images/flags/CI.webp"
+    ],
+    "KW": [
+      "科威特",
+      "images/flags/KW.webp"
+    ],
+    "HR": [
+      "克罗地亚",
+      "images/flags/HR.webp"
+    ],
+    "KE": [
+      "肯尼亚",
+      "images/flags/KE.webp"
+    ],
+    "CK": [
+      "库克群岛",
+      "images/flags/CK.webp"
+    ],
+    "CW": [
+      "库拉索",
+      "images/flags/CW.webp"
+    ],
+    "LV": [
+      "拉脱维亚",
+      "images/flags/LV.webp"
+    ],
+    "LS": [
+      "莱索托",
+      "images/flags/LS.webp"
+    ],
+    "LA": [
+      "老挝",
+      "images/flags/LA.webp"
+    ],
+    "LB": [
+      "黎巴嫩",
+      "images/flags/LB.webp"
+    ],
+    "LT": [
+      "立陶宛",
+      "images/flags/LT.webp"
+    ],
+    "LR": [
+      "利比里亚",
+      "images/flags/LR.webp"
+    ],
+    "LY": [
+      "利比亚",
+      "images/flags/LY.webp"
+    ],
+    "LI": [
+      "列支敦士登",
+      "images/flags/LI.webp"
+    ],
+    "RE": [
+      "留尼汪",
+      "images/flags/RE.webp"
+    ],
+    "LU": [
+      "卢森堡",
+      "images/flags/LU.webp"
+    ],
+    "RW": [
+      "卢旺达",
+      "images/flags/RW.webp"
+    ],
+    "RO": [
+      "罗马尼亚",
+      "images/flags/RO.webp"
+    ],
+    "MG": [
+      "马达加斯加",
+      "images/flags/MG.webp"
+    ],
+    "IM": [
+      "马恩岛",
+      "images/flags/IM.webp"
+    ],
+    "MV": [
+      "马尔代夫",
+      "images/flags/MV.webp"
+    ],
+    "MT": [
+      "马耳他",
+      "images/flags/MT.webp"
+    ],
+    "MW": [
+      "马拉维",
+      "images/flags/MW.webp"
+    ],
+    "MY": [
+      "马来西亚",
+      "images/flags/MY.webp"
+    ],
+    "ML": [
+      "马里",
+      "images/flags/ML.webp"
+    ],
+    "MH": [
+      "马绍尔群岛",
+      "images/flags/MH.webp"
+    ],
+    "MQ": [
+      "马提尼克",
+      "images/flags/MQ.webp"
+    ],
+    "YT": [
+      "马约特",
+      "images/flags/YT.webp"
+    ],
+    "MU": [
+      "毛里求斯",
+      "images/flags/MU.webp"
+    ],
+    "MR": [
+      "毛里塔尼亚",
+      "images/flags/MR.webp"
+    ],
+    "US": [
+      "美国",
+      "images/flags/US.webp"
+    ],
+    "UM": [
+      "美国本土外小岛屿",
+      "images/flags/UM.webp"
+    ],
+    "AS": [
+      "美属萨摩亚",
+      "images/flags/AS.webp"
+    ],
+    "VI": [
+      "美属维尔京群岛",
+      "images/flags/VI.webp"
+    ],
+    "MN": [
+      "蒙古",
+      "images/flags/MN.webp"
+    ],
+    "MS": [
+      "蒙特塞拉特",
+      "images/flags/MS.webp"
+    ],
+    "BD": [
+      "孟加拉国",
+      "images/flags/BD.webp"
+    ],
+    "PE": [
+      "秘鲁",
+      "images/flags/PE.webp"
+    ],
+    "FM": [
+      "密克罗尼西亚",
+      "images/flags/FM.webp"
+    ],
+    "MM": [
+      "缅甸",
+      "images/flags/MM.webp"
+    ],
+    "MD": [
+      "摩尔多瓦",
+      "images/flags/MD.webp"
+    ],
+    "MA": [
+      "摩洛哥",
+      "images/flags/MA.webp"
+    ],
+    "MC": [
+      "摩纳哥",
+      "images/flags/MC.webp"
+    ],
+    "MZ": [
+      "莫桑比克",
+      "images/flags/MZ.webp"
+    ],
+    "MX": [
+      "墨西哥",
+      "images/flags/MX.webp"
+    ],
+    "NA": [
+      "纳米比亚",
+      "images/flags/NA.webp"
+    ],
+    "ZA": [
+      "南非",
+      "images/flags/ZA.webp"
+    ],
+    "AQ": [
+      "南极洲",
+      "images/flags/AQ.webp"
+    ],
+    "GS": [
+      "南乔治亚和南桑威奇群岛",
+      "images/flags/GS.webp"
+    ],
+    "SS": [
+      "南苏丹",
+      "images/flags/SS.webp"
+    ],
+    "NR": [
+      "瑙鲁",
+      "images/flags/NR.webp"
+    ],
+    "NI": [
+      "尼加拉瓜",
+      "images/flags/NI.webp"
+    ],
+    "NP": [
+      "尼泊尔",
+      "images/flags/NP.webp"
+    ],
+    "NE": [
+      "尼日尔",
+      "images/flags/NE.webp"
+    ],
+    "NG": [
+      "尼日利亚",
+      "images/flags/NG.webp"
+    ],
+    "NU": [
+      "纽埃",
+      "images/flags/NU.webp"
+    ],
+    "NO": [
+      "挪威",
+      "images/flags/NO.webp"
+    ],
+    "NF": [
+      "诺福克岛",
+      "images/flags/NF.webp"
+    ],
+    "PW": [
+      "帕劳",
+      "images/flags/PW.webp"
+    ],
+    "PN": [
+      "皮特凯恩群岛",
+      "images/flags/PN.webp"
+    ],
+    "PT": [
+      "葡萄牙",
+      "images/flags/PT.webp"
+    ],
+    "JP": [
+      "日本",
+      "images/flags/JP.webp"
+    ],
+    "SE": [
+      "瑞典",
+      "images/flags/SE.webp"
+    ],
+    "CH": [
+      "瑞士",
+      "images/flags/CH.webp"
+    ],
+    "SV": [
+      "萨尔瓦多",
+      "images/flags/SV.webp"
+    ],
+    "WS": [
+      "萨摩亚",
+      "images/flags/WS.webp"
+    ],
+    "RS": [
+      "塞尔维亚",
+      "images/flags/RS.webp"
+    ],
+    "SL": [
+      "塞拉利昂",
+      "images/flags/SL.webp"
+    ],
+    "SN": [
+      "塞内加尔",
+      "images/flags/SN.webp"
+    ],
+    "CY": [
+      "塞浦路斯",
+      "images/flags/CY.webp"
+    ],
+    "SC": [
+      "塞舌尔",
+      "images/flags/SC.webp"
+    ],
+    "SA": [
+      "沙特阿拉伯",
+      "images/flags/SA.webp"
+    ],
+    "BL": [
+      "圣巴泰勒米",
+      "images/flags/BL.webp"
+    ],
+    "CX": [
+      "圣诞岛",
+      "images/flags/CX.webp"
+    ],
+    "ST": [
+      "圣多美和普林西比",
+      "images/flags/ST.webp"
+    ],
+    "SH": [
+      "圣赫勒拿",
+      "images/flags/SH.webp"
+    ],
+    "KN": [
+      "圣基茨和尼维斯",
+      "images/flags/KN.webp"
+    ],
+    "LC": [
+      "圣卢西亚",
+      "images/flags/LC.webp"
+    ],
+    "SM": [
+      "圣马力诺",
+      "images/flags/SM.webp"
+    ],
+    "PM": [
+      "圣皮埃尔和密克隆群岛",
+      "images/flags/PM.webp"
+    ],
+    "VC": [
+      "圣文森特和格林纳丁斯",
+      "images/flags/VC.webp"
+    ],
+    "LK": [
+      "斯里兰卡",
+      "images/flags/LK.webp"
+    ],
+    "SK": [
+      "斯洛伐克",
+      "images/flags/SK.webp"
+    ],
+    "SI": [
+      "斯洛文尼亚",
+      "images/flags/SI.webp"
+    ],
+    "SJ": [
+      "斯瓦尔巴和扬马延",
+      "images/flags/SJ.webp"
+    ],
+    "SZ": [
+      "斯威士兰",
+      "images/flags/SZ.webp"
+    ],
+    "SD": [
+      "苏丹",
+      "images/flags/SD.webp"
+    ],
+    "GB-SCT": [
+      "苏格兰",
+      "images/flags/GB-SCT.webp"
+    ],
+    "SR": [
+      "苏里南",
+      "images/flags/SR.webp"
+    ],
+    "SB": [
+      "所罗门群岛",
+      "images/flags/SB.webp"
+    ],
+    "SO": [
+      "索马里",
+      "images/flags/SO.webp"
+    ],
+    "TJ": [
+      "塔吉克斯坦",
+      "images/flags/TJ.webp"
+    ],
+    "TH": [
+      "泰国",
+      "images/flags/TH.webp"
+    ],
+    "TZ": [
+      "坦桑尼亚",
+      "images/flags/TZ.webp"
+    ],
+    "TO": [
+      "汤加",
+      "images/flags/TO.webp"
+    ],
+    "TC": [
+      "特克斯和凯科斯群岛",
+      "images/flags/TC.webp"
+    ],
+    "TT": [
+      "特立尼达和多巴哥",
+      "images/flags/TT.webp"
+    ],
+    "TN": [
+      "突尼斯",
+      "images/flags/TN.webp"
+    ],
+    "TV": [
+      "图瓦卢",
+      "images/flags/TV.webp"
+    ],
+    "TR": [
+      "土耳其",
+      "images/flags/TR.webp"
+    ],
+    "TM": [
+      "土库曼斯坦",
+      "images/flags/TM.webp"
+    ],
+    "TK": [
+      "托克劳",
+      "images/flags/TK.webp"
+    ],
+    "WF": [
+      "瓦利斯和富图纳",
+      "images/flags/WF.webp"
+    ],
+    "VU": [
+      "瓦努阿图",
+      "images/flags/VU.webp"
+    ],
+    "GT": [
+      "危地马拉",
+      "images/flags/GT.webp"
+    ],
+    "GB-WLS": [
+      "威尔士",
+      "images/flags/GB-WLS.webp"
+    ],
+    "VE": [
+      "委内瑞拉",
+      "images/flags/VE.webp"
+    ],
+    "BN": [
+      "文莱",
+      "images/flags/BN.webp"
+    ],
+    "UG": [
+      "乌干达",
+      "images/flags/UG.webp"
+    ],
+    "UA": [
+      "乌克兰",
+      "images/flags/UA.webp"
+    ],
+    "UY": [
+      "乌拉圭",
+      "images/flags/UY.webp"
+    ],
+    "UZ": [
+      "乌兹别克斯坦",
+      "images/flags/UZ.webp"
+    ],
+    "ES": [
+      "西班牙",
+      "images/flags/ES.webp"
+    ],
+    "EH": [
+      "西撒哈拉",
+      "images/flags/EH.webp"
+    ],
+    "GR": [
+      "希腊",
+      "images/flags/GR.webp"
+    ],
+    "SG": [
+      "新加坡",
+      "images/flags/SG.webp"
+    ],
+    "NC": [
+      "新喀里多尼亚",
+      "images/flags/NC.webp"
+    ],
+    "NZ": [
+      "新西兰",
+      "images/flags/NZ.webp"
+    ],
+    "HU": [
+      "匈牙利",
+      "images/flags/HU.webp"
+    ],
+    "SY": [
+      "叙利亚",
+      "images/flags/SY.webp"
+    ],
+    "JM": [
+      "牙买加",
+      "images/flags/JM.webp"
+    ],
+    "AM": [
+      "亚美尼亚",
+      "images/flags/AM.webp"
+    ],
+    "YE": [
+      "也门",
+      "images/flags/YE.webp"
+    ],
+    "IQ": [
+      "伊拉克",
+      "images/flags/IQ.webp"
+    ],
+    "IR": [
+      "伊朗",
+      "images/flags/IR.webp"
+    ],
+    "IL": [
+      "以色列",
+      "images/flags/IL.webp"
+    ],
+    "IT": [
+      "意大利",
+      "images/flags/IT.webp"
+    ],
+    "IN": [
+      "印度",
+      "images/flags/IN.webp"
+    ],
+    "ID": [
+      "印度尼西亚",
+      "images/flags/ID.webp"
+    ],
+    "GB-ENG": [
+      "英格兰",
+      "images/flags/GB-ENG.webp"
+    ],
+    "GB": [
+      "英国",
+      "images/flags/GB.webp"
+    ],
+    "VG": [
+      "英属维尔京群岛",
+      "images/flags/VG.webp"
+    ],
+    "IO": [
+      "英属印度洋领地",
+      "images/flags/IO.webp"
+    ],
+    "JO": [
+      "约旦",
+      "images/flags/JO.webp"
+    ],
+    "VN": [
+      "越南",
+      "images/flags/VN.webp"
+    ],
+    "ZM": [
+      "赞比亚",
+      "images/flags/ZM.webp"
+    ],
+    "JE": [
+      "泽西岛",
+      "images/flags/JE.webp"
+    ],
+    "TD": [
+      "乍得",
+      "images/flags/TD.webp"
+    ],
+    "GI": [
+      "直布罗陀",
+      "images/flags/GI.webp"
+    ],
+    "CL": [
+      "智利",
+      "images/flags/CL.webp"
+    ],
+    "CF": [
+      "中非共和国",
+      "images/flags/CF.webp"
+    ],
+    "CN": [
+      "中国",
+      "images/flags/CN.webp"
+    ],
+    "MO": [
+      "中国澳门",
+      "images/flags/MO.webp"
+    ],
+    "TW": [
+      "中国台湾",
+      "images/flags/TW.webp"
+    ],
+    "HK": [
+      "中国香港",
+      "images/flags/HK.webp"
+    ]
+  },
+  "hashes": {
+    "7d29544ad4ab0ce5182a8900356f788e71b57f1392e4d30867e713fbec47e496": "images/sample/away-coach.webp",
+    "5dd0ac3e71b54ca8fb6a59d6e4add1f7a17bf144d14588b96300f823b971b5a6": "images/sample/away-crest.webp",
+    "5c05378a0d030077e67fe98d8cb337011acc7afa0c4de80f63d6b994bb6cf595": "images/sample/away-player.webp",
+    "71082f360514d8caa387bbc600de3a72e42167a86cdb8f96ec4a7b4ae12ca5ef": "images/sample/away-player2.webp",
+    "e95dbd5f763dba5c1473a35115e3342cbd89e4b1acf65ff514b16e45f2b99828": "images/sample/home-coach.webp",
+    "d1b0ef07d8a8670a35a420640b6e55202c0d246769e9e9a751e6845546a56faa": "images/sample/home-crest.webp",
+    "6060d98bcc83e4391e2db9220c24f31b1c6b46caf7cfdbc9e35f5240e77a80b5": "images/sample/home-player.webp",
+    "f12f50a86cb4b109bffd1f492f4c6288f0367397baaf1835a90c71e05cbdbab2": "images/sample/home-player2.webp",
+    "41b7b5459e77dc9e89bd4d6f07d51af040b58bc2d07a2627a5169f4a72f6213b": "images/sample/keeper.webp",
+    "cc9b6034b9d27724d566ce22b4fd6d698edfbf05e53d6f93feca15569e4b1a76": "images/CDR/crest.png",
+    "45033cf75782ca366685e4ea08b5f2fce0c56d9ba3a11103ca5c6e94238e2f47": "images/SZX/crest.png",
+    "949280e27963eb3669c3adae920340375af01a41455a20ad3b9a2789d01633cc": "images/SDT/crest.png",
+    "df5b9b92b38b7391b4a2761aaa6c7f97da6c347c551010b03f1566168d441c70": "images/LNT/crest.png",
+    "9586f84efdf3b984e37b9ad55110445885293a2a93b2e6d90c04efe6da5889f9": "images/TJT/crest.png",
+    "ed4755b2094217e2cfbaaeac9f8b3c4770b7e46967b9ba8df59bc8172dd40f3d": "images/CQT/crest.png",
+    "acb8fa590f5994ca48281f1720c9e1c03497c852debcdd6b15235577fb3ef18c": "images/SHS/crest.png",
+    "bff79dd687ea7a99a2bbabcdbc4814b7b5772884108b5a4759762900fe0775c3": "images/DLY/crest.png",
+    "ed768b566675d3bdf813e854036974cc6292bd64cfc0de984afaf5ddc1d233d4": "images/YNY/crest.png",
+    "4e9554d5a2e3f95ea0e2f6e3fb8ecf4bcbef310b0784e85e47f95b2213544ec2": "images/QDH/crest.png",
+    "c1d71283d51d7c6e964fb658bd4898d46b99a8333c2c1e83c253581fbdc76808": "images/SHP/crest.png",
+    "b2dcd3c8a18caa3ddf69e4624de2225bf8932fff88c4c9edd02ba64862f67558": "images/HEN/crest.png",
+    "33596a96c48e1ec5b30827f306f6381211ce60db26495cb027dc7dcbc3d0e3d8": "images/ZHE/crest.png",
+    "76b5076f7ad7a8da593ff16ad19f3782a3bddd933e43dcc85a85385b8a3c9dd7": "images/QDX/crest.png",
+    "b4f6a3349a3264f89bec0c421fae9260f44dc0edbdfab7a3b8866c6d4326e9e6": "images/WHT/crest.png",
+    "622028b6cb6fb91df2999aa83e39777b2eaeec5dca1c821305c69b06c5657492": "images/BJG/crest.png",
+    "e63d086d04cc33c8a945447d2bb75058e6349c2f5db149260936c2d49dae91d5": "images/SHP/players/01.webp",
+    "a84e3d2d8e94071dae1d9fa954fcfcb052a420e79a90e765aafbaaa021c0e131": "images/SHP/players/03.webp",
+    "01218dbdbf9c0bb6db9eb4b8e02db992bd764cde619ae1ea3e7881274d4d0047": "images/SHP/players/04.webp",
+    "5145072c9dff07a7eb1bdc0c2a6145ac54704d36c5dce6ebd473f59d532c82ce": "images/SHP/players/05.webp",
+    "b2467c18ceabf3500806a509f1f53561cf5478a96909fdb9fe1669aff3fe0227": "images/SHP/players/06.webp",
+    "f7c577d9c5a44ea4f7901e2eb66664a0fcddae053cfc951c5ee51611569b2464": "images/SHP/players/07.webp",
+    "858c4c4fdf83add1ecea6d93d055392cc17e76b98d70da0b4b50b5393bd0a887": "images/SHP/players/08.webp",
+    "0ff754cda7748216fce80b0c255cbe8abf1a6d4286bb63dbe7242f406ccf8869": "images/SHP/players/10.webp",
+    "9996a578bf5c6b66b39428eb7c3961f3b2717766ea1e1ab2de6d315e14c63e63": "images/SHP/players/12.webp",
+    "bf1f033fc5f0034fbf50b568148024f708fe8c287b512d5c0303ae5e6a094a83": "images/SHP/players/13.webp",
+    "a1cbea2e9c188838fc155be1aa0e8230ecf56593d495c4e544d90ae2b9253caa": "images/SHP/players/14.webp",
+    "018e6e85cf91f6a0ee2da53d3105d3e228b18a6a20c202a7d7ce969d2f7ee299": "images/SHP/players/17.webp",
+    "1ed5b250e72308806a10f46c38453ccc75c94a9eff0f6ae9a88d751a91be0c11": "images/SHP/players/19.webp",
+    "eb49f75f727850d97334318b54b3fd8bd9e408727b9593c4d0bc99471f870e75": "images/SHP/players/20.webp",
+    "c0d7a593755fc02aa88ccd002bfcd746e179d0cb43598a12b07120a4c17b1f25": "images/SHP/players/21.webp",
+    "57924565c3c2f409f1dcd1faf6f7e57888e066859a0f965de30dab02e2b34136": "images/SHP/players/22.webp",
+    "f4084be3fdb0e3fe7e28cbd756dd986fbbe5e3cab33ac9ce382684d052aaee1f": "images/SHP/players/23.webp",
+    "f66129785a78bc4ae6156342e7779ed66eaff3426b2a53ba30f904f70c0d98fc": "images/SHP/players/24.webp",
+    "feb74416bb5388612265a0e793f7c35ee3fde0dcb190bd8a46736bd522101a57": "images/SHP/players/26.webp",
+    "07205571aa5ec24e44b2d747c96d1d9d720940ee8a8ec44bd814986f96affe39": "images/SHP/players/28.webp",
+    "69f4403d4047b67367ecc9626affa44a0eec3c380aea9612016e7df3d98b58ab": "images/SHP/players/31.webp",
+    "424331e2be929c35bb12f3eae43ff9542e6ef24a8ba978441c43a73e4533f569": "images/SHP/players/32.webp",
+    "f4fab54f0d9eb961d5305d6989da4aa30f3e258c829fd72345e3db08b815f531": "images/SHP/players/33.webp",
+    "aab9c948b6fda61d95418196c5566f029cee8f42520d612c23e5b088d5a2a8c4": "images/SHP/players/35.webp",
+    "44874f25ddab5205af6c9685f6efc5e96c226e6fb9c5b97b2d3a877b4dcd61f8": "images/SHP/players/37.webp",
+    "547d425a49ff005c3376c70633f5b77df8333f6258cb8c8cad8d33e656eb4947": "images/SHP/players/38.webp",
+    "4b8389fbc9f1bc1a1c78b900d958c4cd83394067274f884f040bd2854ce547bb": "images/SHP/players/40.webp",
+    "78c332f499fc156023067000b6634882708e8a32253790797907bd7fc1d293bd": "images/SHP/players/45.webp",
+    "b0353f50ef85efe5927216d37579e57d576ab1601e4d666abb7a306e162303dc": "images/SHP/players/46.webp",
+    "9e987ec0c61b5f1d00b4ae194d4e4939c074752744889d7c98719719a4058288": "images/SHP/players/47.webp",
+    "690c489665e5d3765329351c49af64e3de872072a7ecc9e61ac244de85e798a1": "images/SHP/players/49.webp",
+    "f0632165248f8de6e538b97a332e29dd585b510adbb22e81bce8698c278bf24a": "images/SHP/players/53.webp",
+    "dd7f66a5be5d2e99f21ecb4086f45d34852fae7881284a8b2f610d3e27e95f65": "images/SHP/players/54.webp",
+    "470e988991eee08a2dd42ad422b08b2b464b4acb5d17a872b716291b4907ef6e": "images/SHP/players/55.webp",
+    "9aefd5c5848d23ffae1129e1086821aeb65d7a61b88ff6e76d9c006d15fa22e8": "images/SHP/players/58.webp",
+    "371c41840527e90678437b54d60f26484d94e844752640b618ec7e11d854e588": "images/SHP/coach.webp",
+    "bda7ef53abb069c30fb54cbf079986e22f3f730ee1ad0d34b55e658ddaac07ce": "images/SHS/players/01.webp",
+    "0f1f38329ee664ff200c2c7b7ad032bb70716b7f8802c61baaf26540017f0715": "images/SHS/players/02.webp",
+    "e6fbce40fc9493ed976e8dbdc9e99ff857e45c1722580bdc1bcee0c3b37e29cd": "images/SHS/players/03.webp",
+    "804987df20d68b0cf341b53581c6dc1d4da93dbbb372acc848310dca471c5156": "images/SHS/players/04.webp",
+    "cf52c7a52889489759e6e94fba55f52f8113e75d872ee3dce8f00dc942de8376": "images/SHS/players/05.webp",
+    "a5d2a360fa51dffebea921858cafa969bfdc4d44f037b8d9e5189b8fecfd5d8b": "images/SHS/players/06.webp",
+    "2de0aa2709a921b2f4d1c7b3d864ab3cb581d9488d89f946d7cd4a43fa7df396": "images/SHS/players/08.webp",
+    "69ab8e2254acf4a25a24e7766864366590f8dd0f9e577950d7c6521e381153fe": "images/SHS/players/09.webp",
+    "0006f59c2e20d36364018e031393b1161fb776c47f2d3a4234beda8473d018d8": "images/SHS/players/10.webp",
+    "044806393943a15b9c8a7f5f360673b934d44a27fbcbd14ec1290b48199f51d0": "images/SHS/players/13.webp",
+    "622988999cc4700b4b96d4de50aa975c9861482f2448f223e8d45f8941c44d66": "images/SHS/players/15.webp",
+    "5769ca6af9b68261d0a8e215ff5a50acaa39b52f5a5d591ebf61a3a075582f41": "images/SHS/players/16.webp",
+    "d71a660683429bb30b8579fab3fddc908514279cd9630c7661482160d6494d6d": "images/SHS/players/17.webp",
+    "dbfe8cee19cdebb60f8f795a7dd57e901bcb3a68961d9e4ee770ab7f8b0e68fd": "images/SHS/players/18.webp",
+    "39fdd3698a217ce0816667033226f5e51c135b8531109ed6c18804e6950c4c88": "images/SHS/players/19.webp",
+    "84af5506631a3f0c144adeecef857388ae3f7ce7ecdd1bd8c3d30601137c1d5b": "images/SHS/players/21.webp",
+    "ad9d46cb778186427c771a54b19e2334a5199dec16b7acf2b202ef3f8d60cdcc": "images/SHS/players/24.webp",
+    "219067ac80ca8d5a5b7974ae4779c0d6b9cb77fc98b5af5148e2833915eab1e5": "images/SHS/players/25.webp",
+    "67ab57f2a26f664c6f96f888219c32a437cd89e092441db0be679d9a6da94ba5": "images/SHS/players/26.webp",
+    "da124a15a0b6de4f58754cfa58dd9bb50eb7b2b67843f83b19f014076f62d8d1": "images/SHS/players/27.webp",
+    "51614cf63cc8cab60fc3c2d56d6d21f32800afa54bcb8d74b77b0b420bb014c6": "images/SHS/players/29.webp",
+    "b6805a4f3d1e21e8680f1ae97ce5680ed38347ad21cb0faf316ded6a33caf412": "images/SHS/players/30.webp",
+    "e157c247f9b9b5cf531d2b908ece4d05b546f05f917418e2313ddd059b6de7e4": "images/SHS/players/33.webp",
+    "91ba8363832caea781b3ea7a2fe22e95c0d72626537b43ea642868689919c335": "images/SHS/players/36.webp",
+    "761283b7ea0be7dce8c2e583d0506ee6319300da37c23d141ef027e275a5412b": "images/SHS/players/38.webp",
+    "2f8b6ce5a25215c321be4828ccc87a1afd0b424041733513461e7e67037eadf9": "images/SHS/players/39.webp",
+    "02ebf84a9c9a1516cee137f377e474c643acf291b5fe8ccd4b6666d874cdd19f": "images/SHS/players/40.webp",
+    "3c5b6dab5044635a12c850b61c9e539842e4f9cadfedc9119a56da05a718851b": "images/SHS/players/41.webp",
+    "9ca37d48c252792c3106adcc5f23fa6e020489ed649d06ebbd1b2f14981180bc": "images/SHS/players/42.webp",
+    "6138922608858bdbc3b0815575f62402cb5654f78c2e88697e8a7199173d2dd6": "images/SHS/players/43.webp",
+    "99ff7b0a93d3e4918ea780387fe3d8f4a18447b48ef150537a0983d4c554ca64": "images/SHS/players/44.webp",
+    "64b4b6932962dd7550a34822b91039b727c9cbaf22fedb0473cff61729023af8": "images/SHS/players/45.webp",
+    "324bfec3e518614d5e553718c43ae8237e31ac045fca24c016b4ff68741861e7": "images/SHS/players/48.webp",
+    "8afd0f25556d1b73e0809b0bcb872fd91137f064868c19888fc9414a8eed63ea": "images/SHS/players/49.webp",
+    "d92e5f5ae6d6ba2fe6c22db7268356b3c4b8eb0242fec45aa7cef10a7d8c3f38": "images/SHS/players/50.webp",
+    "ab314c9221fbad4a924407ad3ba0955b6c13dee53921f5f0789cd7d8488e1df1": "images/BJG/players/03.webp",
+    "fb0406ea4e8504d81096df65922d5cded2a61c70e2e5fe33fdb086c4854710e1": "images/BJG/players/04.webp",
+    "5c9cae8c69b169cbbea23ca244a88651d7ead03adbf990b45d8766f511240ab9": "images/BJG/players/05.webp",
+    "dbc87741bb81108a78b69701e13b21507a6afdba7d543dae9ac2854e242371c4": "images/BJG/players/06.webp",
+    "62fd4a9b4b624b2b900573184b7d51b7477bc4e6cefc30ec500da983a419b457": "images/BJG/players/07.webp",
+    "7cf77353bc5aae25d9a525ac957e6ea22d6a04d853860db5b4acb8de1c03394c": "images/BJG/players/08.webp",
+    "0a93f07d3b276dee35882aa67202277aca9906b86aafd7c816160d1b1b0ad714": "images/BJG/players/09.webp",
+    "38f9a1a63569f4b44ff25113ce8d548dc053b66cca9f0fd6863e2160ec430d8f": "images/BJG/players/10.webp",
+    "d9a2b3636afefaad656d77f3f64505e6cbc298cd7a7c333d6d8849ff7592793f": "images/BJG/players/11.webp",
+    "7d034a88c3947cdd39cee42c613fd1c1e2fd5934d1b0a05f333d02d6d7536db9": "images/BJG/players/14.webp",
+    "03f8a03d59f7a9835efe6bd0c502534894e1e1b6d1058ef9e661de6eef066dbb": "images/BJG/players/17.webp",
+    "622d2a8e88c71d721d03526ccc93f7a4f99c85d35164b5589ceac0870ed186ce": "images/BJG/players/18.webp",
+    "3638279012278c732f847c6a375dc6ec6e2a5dd1f3e2e1ed02ee227b086aa2fb": "images/BJG/players/20.webp",
+    "7c220708d7eb89ee862cad740994a9c7b490b1616feed29ac1ec0a819f4157a4": "images/BJG/players/21.webp",
+    "fcfd484c0d5b6c451c16a0f611bebc1211c0ed801eb9669c647fc87e24b1afc5": "images/BJG/players/22.webp",
+    "64e12b2a3b34a40eae67ba8b702e4a6d2fb1c6360c930673d97d018cebc6e5ae": "images/BJG/players/23.webp",
+    "75ecf31add68e7a5e4c79c5b9cf41f3cea7c5ca2f76eb4f307b006adc59a9680": "images/BJG/players/24.webp",
+    "b187981ae30891daec740ee5ac3c4c2a0b242933d652b71212eebc2a525a7908": "images/BJG/players/25.webp",
+    "0517023a408b85515fe52671b3d71af171e5eef1422231736c9cedf5b2d03ba8": "images/BJG/players/26.webp",
+    "b410ab34d918b4ea84fcbb4c78ea8707b30fa4f602546e6fcbcbea968d395e32": "images/BJG/players/27.webp",
+    "f62e34110df01de329b9701f3b6b98461a26bd66434cb1b484bc7064fc2b0629": "images/BJG/players/29.webp",
+    "8f935c190345ebddfc54086044c6f1f15226dbf766f355432f4ef9cf312f0f21": "images/BJG/players/30.webp",
+    "3812a97f4387e505cd9121f3e2cdac7628da39817149ae74340e86c3124d5826": "images/BJG/players/31.webp",
+    "3dfad5c338ffe8a046485fdcf3e823a8bf6a575f02695507e43a1852a86c87dc": "images/BJG/players/32.webp",
+    "c8b437af67fbf756a6230313a51ad78851d624ce907cf695b5868fa0e53265f7": "images/BJG/players/33.webp",
+    "8dda8eb3a6181b86b5871cba4ed51da9271a454a88964b81df78b10ad68a2c75": "images/BJG/players/34.webp",
+    "813a4b3d96b4f85e4be7cec1b2960c625a1afcc761ef3ea4bfac9ad3f96cce50": "images/BJG/players/36.webp",
+    "ded9990109c7786bdeae093ea9235c4d85b366c4d2ed1fcd22b0cc0d871b48c5": "images/BJG/players/37.webp",
+    "1558c9587478c9de99f16ee229b1542053ddd165e242fe0f8fdfce8e4cf9b3de": "images/BJG/players/41.webp",
+    "8af22986b9542d6d5bce3767b9c9c14798f1cbc3b88cd913e00aa059ec5a192d": "images/BJG/players/43.webp",
+    "f160f20476d15163a447248b7a1a1df1f6629dd97a2c61146b2eebd6e9176c4e": "images/BJG/players/47.webp",
+    "37affed3f4fee80a8447be2ef14b17f8bde9e7505056f5934d1aa19ed4f5b72a": "images/BJG/players/50.webp",
+    "7365d7f562361e8358b480a9b3aa9023e03e4fbfdaed5ee37999c024a938599a": "images/BJG/players/55.webp",
+    "2914288b59f2941b75c029ee797bd83c19aa2b495947bfd330e98f54f13b9f4a": "images/BJG/players/57.webp",
+    "ce3fa25c853107490e19b14514632a8941530c6f252de60afac95c66007aee1a": "images/BJG/players/58.webp",
+    "7187b1de93e02e21733fb6dcfbe1a579d408e19f8c3f246c0f0c364b3cff579d": "images/BJG/players/59.webp",
+    "61fc625cc8b77ee7c998b0981355275c5b572490a552d17fd7bdce54e0bb9e72": "images/BJG/coach.webp",
+    "09d1572b7ebccd5f4ff6db9570c07e764184b5b547e1f7d4d229c216737b49ed": "images/TJT/players/03.webp",
+    "b5b8694d8f80a1519f324066543392d44f2c081cea8de3c6dc3160479922d3ca": "images/TJT/players/04.webp",
+    "b9fd854951cf899a2fb3065dda375582702a734d787432e6e99766bf55506f5b": "images/TJT/players/06.webp",
+    "4782a3cdfafe1dce85bbe8c9988793e46b0fde78039dfab4f86dd829d49f8720": "images/TJT/players/07.webp",
+    "93cb41cc5d5716325fd5a5892fd07fa2ef8dc5ebf691f81195c2080bdf9e70c3": "images/TJT/players/08.webp",
+    "69f1a83d14484576341cde4c98ea25e20412aa311986eefa25e352b6b6476a70": "images/TJT/players/09.webp",
+    "ba29831f17b2b2a1790dae05d313b0d315986bf59d56ee3e2560710df3703158": "images/TJT/players/10.webp",
+    "7ab4a940827923ca788b41de8359708b27cf79a4bbb4952a6d7e6fd681919170": "images/TJT/players/11.webp",
+    "191379082029bf9782ff09e3faf6e49debe02bbd8c29a063f9b4174aee5a41d0": "images/TJT/players/14.webp",
+    "59e12ecad8c071371f2e0abb355de302dcee6fb98bac0654ae880420108558b2": "images/TJT/players/16.webp",
+    "0a7747b9110e8fb58ecd0507c5d21b3e07e6562a4236475c145aded7488aab99": "images/TJT/players/17.webp",
+    "53ea2255c06cfb33a389f635e881c99923fb2772ebb1ed38a146eeb7ec2c8e54": "images/TJT/players/18.webp",
+    "08e453f106a5df2ad7c6dc63e5bd14796e6466ef7cf1ce2f26cd0d26f302c668": "images/TJT/players/19.webp",
+    "27dcc5700311b02ddca97aba326cf05f154f89d7d993b4898ec67b11ea17e43f": "images/TJT/players/20.webp",
+    "103f35a48316c974f78e8005968bb9bdb0a005620ebc9ffcf305a0b0161519fe": "images/TJT/players/21.webp",
+    "8029e14f77172e9daf852ce7336d1a82fe7bb389f97efa03afff27f9b4ebc923": "images/TJT/players/22.webp",
+    "48954b659922728e72c918703de4a5837cc9cedf3dbb2c241a4bce558aeadf7f": "images/TJT/players/24.webp",
+    "451ce5106b17ef17046bea17dc7113325c8c232d79047599562596d7028323a4": "images/TJT/players/25.webp",
+    "cfe1f146d77230152f6ccb4132d313ba28df6c7e7431dce104b2a60ee5b6a7dc": "images/TJT/players/26.webp",
+    "306ac7c8216d88053a9632d230bac9c325cd1d9c06436d01198be6310a6f9f60": "images/TJT/players/28.webp",
+    "b53fd4ce2156773192e49466bbdc9ec41df494f894dbb9c0ec949c79dcd16243": "images/TJT/players/29.webp",
+    "9b9b8b3b4a0665d96e7082a40137b76d54c682110fa117fd30c514bf77e1d568": "images/TJT/players/30.webp",
+    "b772b70ca0780fb12736afaa441f3d4a23cf2cba396aff9959487de6c5d981e6": "images/TJT/players/31.webp",
+    "dfa4b8d0d5a2c489bd6444bb12c74a06655b4541a3b7a3e0f7d4317c8785b614": "images/TJT/players/33.webp",
+    "274b5aac385cdb32f3e282e4b51ae3a1691e6cad05590e97bb8973f93d298822": "images/TJT/players/38.webp",
+    "364e891b90edd37d8e6e80508c65548f67d4ed29adfe13ac881030770534cda5": "images/TJT/players/39.webp",
+    "02164db795ddc6381e25f3f7a03eece1dcf9a50da979ee92324f7d5534f8fb5d": "images/TJT/players/40.webp",
+    "638b570223b4be02bd6a280ebe540fc3865c2102b52ca4e4eecbd447cab43f96": "images/TJT/coach.webp",
+    "307b56bdd998432f97b39dda267154c6df5a20bdf3d29602a00eea8fa7f02577": "images/ZHE/players/01.webp",
+    "9333aa8b59f9dbe1419cb915d816cc1a3e49f20efff13d73e6f65baa951f8ac0": "images/ZHE/players/03.webp",
+    "24c12265559a87aa0ae1f90f9dd705b054fc2fa76d791a151408e0deb5c0d72b": "images/ZHE/players/04.webp",
+    "7ebcce2b4954eeb6d3bac8e10a8408f7116fedd6844c24027c7e959cdfc71112": "images/ZHE/players/05.webp",
+    "e67f086170f9bc1afd078b4dbc3cedcc360d78486f1a7deb9d4722a21204c81d": "images/ZHE/players/06.webp",
+    "36e4ad43887a545125ee2004ce4bc76070737d2d6526c0b4939ea16f0751926f": "images/ZHE/players/07.webp",
+    "74c39cb559e5dbfe0522f45cf9e6db419888419810c13dc4a59051702619493b": "images/ZHE/players/08.webp",
+    "40aaacbc62f6b8ee330468aeb1d68ffbb5188017718d17ed0259d1e3e2ad916a": "images/ZHE/players/09.webp",
+    "8891a48e9242103aea6e03c938c3980e6ff254d3a9a74a6fcb2c6fb56c35abbf": "images/ZHE/players/10.webp",
+    "f57456695728d7e418a629cc61bf54748544c6fcb43274d3fdbe0337c619d2b6": "images/ZHE/players/11.webp",
+    "50c3e4bbeafe9c7330c7a2f7980ea145cffaf64cae827f110c960937ec381ba3": "images/ZHE/players/13.webp",
+    "fef5311673b6f9139a9365dd21f8555c1028d0c99f8a5ba56c070108d4f7b965": "images/ZHE/players/14.webp",
+    "7283d5c2381d2f61bd54ce1b99134a8ff0d8bb47068eabe7e917a306a4bce212": "images/ZHE/players/16.webp",
+    "9a9f305ccf8572490fe391c8502863e6a83f5402f7b697d36748efb90ee9a669": "images/ZHE/players/17.webp",
+    "c95c7ad5f66f96b7a75c1e63f0337aa513b47dc6528127a59673ac50fd1928e1": "images/ZHE/players/18.webp",
+    "dd5b6b8c43e20dc6e97ddb35be62d9bf998bb0d45dcd0be96ddcbb380afc880e": "images/ZHE/players/20.webp",
+    "b9f7b57230de4ad5173397b662714894df7723144a28706742d9474bc004ecca": "images/ZHE/players/21.webp",
+    "051fdbe774b049979d744b94263dbfc997a9a2b98226e6e12d40b812a274f99b": "images/ZHE/players/22.webp",
+    "7c4e2f6f0eedc616c2767a93e1a010b924a482e1cf6894d914729fcc8ce39e02": "images/ZHE/players/24.webp",
+    "2d8d1886ac7333cdba52d9470922bbb31f7f174312fafb3e0e012e4d90ba8303": "images/ZHE/players/25.webp",
+    "017de35a5ba7c806a1b149acb3983425914f36df995f039b15218664e7bd8466": "images/ZHE/players/26.webp",
+    "454dd860d9ee535b688c4a733bfa558efe200444fec9d6ad53c50049b1723802": "images/ZHE/players/27.webp",
+    "fa882a5c8fe9ec2d325fd6db595495f0e12c3708630c50ea0e85144b5c8fc0e8": "images/ZHE/players/28.webp",
+    "aaea66fbac85604bd72dc1d1f183f7d6deae0e38ecacaf82f0603beb0ef91e40": "images/ZHE/players/29.webp",
+    "1f12f2b20b0f3d210f5f683cd0b0e497b59e6207e62f8b46407338ea556f9af1": "images/ZHE/players/32.webp",
+    "cf1496fe46124ed7b1fb025f59ed47f7cedd88665df32d2c3b0fa10c399ae632": "images/ZHE/players/33.webp",
+    "d0db957144ab22602edb1246e155d6cbc56e2d4f0dd9c76dd105d3db19b88cc0": "images/ZHE/players/34.webp",
+    "8873e76f258ddead6ec58475037e89706f0f1c8d2e79d06278733e69061e7d81": "images/ZHE/players/36.webp",
+    "5c37f5cb32d7c320118455a6d6a4bcee970687b8e30e2afe2c524b243999bfcf": "images/ZHE/players/38.webp",
+    "73b1935d900f67c70053533b2a635bfea50f747f8d1491d998c569c8dc105ebc": "images/ZHE/players/40.webp",
+    "e3359f67e0469f4b36e64b014ca8cd8fb2910b65ba9691ab812eec5370d65d15": "images/ZHE/players/41.webp",
+    "f32fd4b31ee18c52cce72b0b6a1589679f517524d95a23695d328a164d0d5dc5": "images/ZHE/players/47.webp",
+    "c19050ab46c848ffc1b70a4cd13de3426b1833de8b9507c873009df0e67dfd39": "images/ZHE/coach.webp",
+    "ee7345c52ade9d0168179de32fceb775065bf8fef19ab20bd1a854d14fa96487": "images/YNY/players/01.webp",
+    "6e77a209c4e86e3805a25af6758d9cb094b804b294c4b9ceff359711abeea427": "images/YNY/players/02.webp",
+    "3061f1398bc0b6f5b9281782cf83fb48a3e80d1c60469378e3a14b2edaa2d8c8": "images/YNY/players/03.webp",
+    "210b25d44d733497a6583ece82b5dd3d5b71e9789d353253753d1d0e5ddd58e7": "images/YNY/players/05.webp",
+    "dd91bdcc04b94fa85c1b54bdac045667f64641340ac5e705819053d83d7e0fae": "images/YNY/players/06.webp",
+    "f1d771f21223a431d9b203572eaa90571496eb598883490777e0f2fce7042f65": "images/YNY/players/07.webp",
+    "6eda5a8c7a91dfc55b021b15613acd0687ccc045586bef61ad8eb2b7d268ee31": "images/YNY/players/08.webp",
+    "e9b4294213e3413b18214ae57a64ee07614951018a57e963327da5ff5b05c117": "images/YNY/players/09.webp",
+    "113e9b7b4f7847dd166cdb5754c40426dee0123836c2bbc38cde29455290b358": "images/YNY/players/10.webp",
+    "219902b829d06f659c4ba5726126a15ce8095191cad26d00cf7c664792537b77": "images/YNY/players/11.webp",
+    "1562de06d1f02763543e5d9c57b29e7e782eb17b06b1e4b2f03e2635e80ab370": "images/YNY/players/13.webp",
+    "d347c3ab9fbd078429472aefcb7b9be2a09b5e97c7a83bc46bd50c24c0637111": "images/YNY/players/14.webp",
+    "9d018676c3978bd0742560a7006c0a739553e7eca83e0ef64ac136225ab19529": "images/YNY/players/16.webp",
+    "ea5d0f19ac54e64344cbdbce4699e76d61f8e7bafb7406c269e7b2e4303dbc3f": "images/YNY/players/17.webp",
+    "48fe568050be3041235f991995636411a344dda789782b051fd55f526c64d7ae": "images/YNY/players/18.webp",
+    "ba6e19726644f33b5f636851b478a53f4c994ad4a4c0ecaf3306af58a08de4f7": "images/YNY/players/19.webp",
+    "85c6404d018c0419076c64c4ab23313ad6620f4155f4aacda07bb3df092c0145": "images/YNY/players/21.webp",
+    "4c889a7dc73284ce5f03a9bb4f1163b8e348afb8d4900b66e85435005c33026f": "images/YNY/players/22.webp",
+    "ca5924d31aa435f29eaac7ae9a3cf4af19d92f8bcc7937f8009dd2465cf3ad9a": "images/YNY/players/23.webp",
+    "436acceccd799232981ddeb1d8f56cdcf6ff38773b72d43833f97c3e0535d297": "images/YNY/players/24.webp",
+    "841bb5fe2a550b0314a2a44651d6ae8513cabe5aac6aaaa8805e449724ecea72": "images/YNY/players/25.webp",
+    "5bca866332ad97c5ee648cffca6c397028cf38405e151e864a2441d59ad99794": "images/YNY/players/26.webp",
+    "bf354d94c099e292e3507da7636e73633f1482a94d28d4f092e8b8fce309cf42": "images/YNY/players/27.webp",
+    "bd65840898ef81f4aa97dcb00cbbd106251a8a4452031b1898258bcb8cec95ff": "images/YNY/players/28.webp",
+    "b6cf34d6007d80377c40497fd5f6bd7ae262fc8d74729f604f5c66bc17f00634": "images/YNY/players/30.webp",
+    "1ff76921b0d7625ad78ea9488f77bac8cecd2fe4b664c11b94a74c5eee3eacfb": "images/YNY/players/33.webp",
+    "ede538cf72f3ecb6077832a40193f88d95455d469feb32c93f849dac8accc977": "images/YNY/players/34.webp",
+    "3c2aee59474dbb22745c5f19a00e9568f2a2affedf2852580cbaa68eb703d750": "images/YNY/players/35.webp",
+    "04ed173d7b2ec484a2add998eade68d0ae40ccc35e494dbf4b084847c43079a3": "images/YNY/players/36.webp",
+    "b5f1bccf98e2f7cf48398a27c47ea465d26c2f8f972a1081cdf0a8128f5a19b8": "images/YNY/players/39.webp",
+    "3aefc31a4abc44288fb82e69734a785d652f16c56da19af861ca5410eb25a259": "images/YNY/coach.webp",
+    "0bff4eed62f0f36ad616c4a2b6e641ff83e7dc8842b9b84df0d6f63e2dd87f05": "images/QDX/players/02.webp",
+    "08c323ade711ac5f37a266cc3e5e1e9887ab81934aace79a7a5c5c4736e926dc": "images/QDX/players/03.webp",
+    "9f18887f877d305441a4c08aec4223b8b7d2a9b625c78fd1d293950e952d5bd7": "images/QDX/players/04.webp",
+    "902eed9d15db321e49ae02c7ea327f6004018242c2ae6c33fe796f64b0e0a7e8": "images/QDX/players/05.webp",
+    "d853fc502e8f7565e1fcb9bdf07b33c5b6c5d054ab034bb7c3cb53a8c2e652e0": "images/QDX/players/06.webp",
+    "42cb5aa654f8dc19d188e346e87054ee0a04fa08fa8601ff338e35658eaa4072": "images/QDX/players/08.webp",
+    "2cb4b1fd7442d1743645daf6e70b63eaad091bacae49eba2e216f5782d8ba4fd": "images/QDX/players/09.webp",
+    "c0aaf184bb5d75b38365d21ca40323174de74b69fd672a3122b66e524a0b0d5e": "images/QDX/players/10.webp",
+    "47d6ce7b074570197385c43de9a4d7e6833a6741d919a6757c616167fb718c1f": "images/QDX/players/11.webp",
+    "c2fd0780f2c3f38fe9d4515d735edd5dda3710ca5c495e84aefcdf705bd3361b": "images/QDX/players/15.webp",
+    "ec65730237f56dde65e96992f4d49e1e5ee06a4f602cfc6c6bf719ec3df4fa5a": "images/QDX/players/16.webp",
+    "4ac2ae173665e73878650673a4961f9a2b7f536db0569c14f547fc33108c6ec2": "images/QDX/players/18.webp",
+    "ba8bcf29521f23dd29a9d469874c95dfb7662c923784554861670fd7619b9d80": "images/QDX/players/19.webp",
+    "2d8389c63c78822352c4011774dd4a365fe11972b0f09d5335e2568318fda114": "images/QDX/players/20.webp",
+    "77ea19f0e1c899d6cd6f4a1f83176bcecb7c5840e438a74a18167e7ef1e91de2": "images/QDX/players/21.webp",
+    "b3b8c5cf183ccc5d2ba793af7cf49d3bdcfa483e3d3eb4913509440a5f2d1247": "images/QDX/players/22.webp",
+    "3d8a1da420e39b18edee35abb39811aecc6374f451274d04b91fd41d4a50ed81": "images/QDX/players/25.webp",
+    "d4662d55259386eca342e52b5300aa7cd63f1f179e7c255add3282ed9f8520bb": "images/QDX/players/26.webp",
+    "b07c53d542ea05f03cf5843bed520c653f0a1d87d6651d8e8b4fd184a2124b1b": "images/QDX/players/27.webp",
+    "85a589f6738e9eb47ef98b0d2d59004b8b6f4900b5d3bb51a2e1098365cc3cf6": "images/QDX/players/28.webp",
+    "5111e9adb59987e4deff761a5b6cbd945ebe9d35f9a19e59c8de5ac8719f3233": "images/QDX/players/29.webp",
+    "975c0457ecb7a0002de4ce599f8616f045a756c89b46404e77bf043b19059f4f": "images/QDX/players/30.webp",
+    "f2db828fbb53aff0346c8cbfb249cd298366bdd03e4087de64efdd361b535e6b": "images/QDX/players/31.webp",
+    "0b3d23011d61ddcb546079531a3c5b612863e6a3c27504e41f023c9905e9c30a": "images/QDX/players/32.webp",
+    "70463d2aa15db87b026b624c5b947560a6d3adc67e8c8fcc495519e3be68d4fc": "images/QDX/players/33.webp",
+    "1aa37150c22eb34eae1d2debee8433437d5b611137d82d0b40059c734c9cb9cc": "images/QDX/players/35.webp",
+    "fb9dce248c5f8912e37e8cea40ed069588e77376d8b98ba53e2a6ac7309428c6": "images/QDX/players/36.webp",
+    "1ae008cacdabd77e445f5365ce13cf6c25f4b810908ea10c035ba9526631c7d1": "images/QDX/players/37.webp",
+    "30c1caff1530c8a85d3af7fcfc149e6c1cd6893bf4428e2beff163b134b4cccb": "images/QDX/players/47.webp",
+    "2ca179c3776f8cc0c8328bc91d9f29acfca24496f8a57fd82825cdc8534821be": "images/QDX/players/57.webp",
+    "20f451f267d723827839c513d6fa0d64f3434e0496be63bfab93526744137666": "images/QDX/players/60.webp",
+    "f9e44a3e2e560a6c6aee76142237cb362eadf2943e12e2486840e4a49ad35dcb": "images/QDX/coach.webp",
+    "8d1e1ce23c9a487c25c3f87348c1db817bfcf88328329a10a3d3094a663f3002": "images/HEN/players/02.webp",
+    "b63a402d90094a8ab3f808295908a00c64344061f8eb4a9c273f20ce54387105": "images/HEN/players/03.webp",
+    "d2be68f8e9a7ac058ada99fa14ffaf5cbf0890992f2c07e0e70577e5dbb3608e": "images/HEN/players/04.webp",
+    "731f91eaf42698f3ecf6a5594fcec3f31e7edab6cf65d91f4efb218853123675": "images/HEN/players/05.webp",
+    "a0166456e7668391bf6fb9b6ddf79b362ce11f7200c58c1328522705c0fab548": "images/HEN/players/06.webp",
+    "476aabc2ecd5699b41756493f2f223dd12785859b09ecbb58b9871344b4df993": "images/HEN/players/07.webp",
+    "5ea97d660b076643fce5753851c58af7e37022f576c575a4e739fb4639167395": "images/HEN/players/08.webp",
+    "b46e6014d01241cd5a766a08253d41dc2b1b6370d759899499a8de4c5a12e36a": "images/HEN/players/09.webp",
+    "8eadff098259cb433be492f287162caeee084830845b2f11d4c2e4d4fa5ca202": "images/HEN/players/10.webp",
+    "50e453b76a898820d40aa865b3b424e4489a1e7ad7a8a8d0ddc9fefce5586b7a": "images/HEN/players/11.webp",
+    "2d5abe80e67a6d0b05b769a423d3223785cba3438e7be3b11999a5cafc877f71": "images/HEN/players/13.webp",
+    "05d9b749e83ecef5497a5cd42868dd89f810bfb0989c8a12422a787ac59dd163": "images/HEN/players/15.webp",
+    "7f389137a6caf45296422ca2e66058bc883cc648c006c54b0c6054b1d590a9d1": "images/HEN/players/16.webp",
+    "bc4da4ccfc9e5092b513668228715f59e7f3aeaf4775d37058e0359d33518b00": "images/HEN/players/17.webp",
+    "1f8b64be72be2b74bce4ed5bd18b66d767f78318dc9f01c74af6315f53bc145d": "images/HEN/players/18.webp",
+    "bdb55394cc35480bb95beca9cdc63a039b5990316e35c929ccf7a0549e40a3eb": "images/HEN/players/21.webp",
+    "cf520cf6ca6b0dab65a4eab13e743662306349a61ed490e240884f4b21ec7e8d": "images/HEN/players/22.webp",
+    "646144bd6dd1fd8938909d366bd589f205898bee7f5c3518ee1f84cb02f75a86": "images/HEN/players/23.webp",
+    "2b5750a126990d03b40a0cc134060ffc9382b459b25ae32340b982789c01de79": "images/HEN/players/24.webp",
+    "d4e76db642d9598193be7bc94a6dd79707e9d2619556cc25234d052fac2787e0": "images/HEN/players/25.webp",
+    "47580509afb0bff1ba72833a8c1c46e9f6a350910be0bd11ff2a4f41145839a9": "images/HEN/players/26.webp",
+    "ae9694afda909ebf876c0c0809dd94522a4c1917343f2bf6416f73b0d6f06443": "images/HEN/players/27.webp",
+    "aee4444ae851aeb6a94c86d9c58363632176761900b1e3a788c9933c1cb25aa0": "images/HEN/players/28.webp",
+    "50f499245a378ba1b993418c0a6df44152564af141827c35b51466b38d0f7f5d": "images/HEN/players/29.webp",
+    "468fb540db583928d9bef9aaddff830f296c806f482f4316660757f39a8d90bb": "images/HEN/players/30.webp",
+    "3802f8f73067ffa49fc933efea1c344c3b6883342c6c60b6b910c42fa9b8a023": "images/HEN/players/33.webp",
+    "8605fc323c7d3d88b0c1895810da962461adecd5c8008ad04d925fea6f8995b6": "images/HEN/players/39.webp",
+    "58002a27b6330164c2b73a3b880399050dbc1724b2fbe00c9d6dcb54281cc7ab": "images/HEN/players/40.webp",
+    "3e9a519fd18b90ef607b4a75f0d282ff448eeb594612635567e7b20c77afab18": "images/HEN/players/41.webp",
+    "bb8d2dae833bd839872c2326b0e815f548c87124f97f612cffa832fc6cc20c51": "images/HEN/players/45.webp",
+    "981a5dc624e48166b94de28b4bc3465ecaede03a15ae83321099593571e44305": "images/HEN/players/46.webp",
+    "6c42e22ef113eb926e61f4c8050fa60366eef08847a01aa065474a3c8f5dfc4d": "images/HEN/coach.webp",
+    "0bedcc4308ba931a1281edd255678a164792426e33d46b02cf381f4d62553c6c": "images/DLY/players/01.webp",
+    "80a88c2547216f2d99429eed003bfe6960c6766212d8a140f2415da58009f772": "images/DLY/players/02.webp",
+    "230d707768cb953f93a00384419502ac70cf6fd0aa82647c822be988ed123f55": "images/DLY/players/04.webp",
+    "30c10e89cc4e406645d3583ebb58a12f3fc7e3c14b91abc285cb77857b83b55f": "images/DLY/players/05.webp",
+    "dca28cdfab50acc46fa26f574894aa4e6228a3e6ac3c26a49379ed860aec8034": "images/DLY/players/06.webp",
+    "278d064f7e571d198f6aafd8f14a223b28cc0a09d8e9666276d44a7bda223088": "images/DLY/players/07.webp",
+    "8fb7daaa7b22f19bffd563df1f18fec13a9182f59806e436c7912836300ecf37": "images/DLY/players/08.webp",
+    "33aea2540040d663e4909e8e3734b3b6103de6153b76f253f00eb427ddb2f6f8": "images/DLY/players/09.webp",
+    "d76db64d5eb49a08b344d7243e3eb4ef93aaf86d0493734492bc4f1c336eb604": "images/DLY/players/10.webp",
+    "62b5bd5709cec0ec262fa89b034c7834a15b6569f9858edd921e2f809c1a21dc": "images/DLY/players/11.webp",
+    "0f8ccce7e33193747a266b33337eef8801a42f60bf579c8458e29916790f3c0b": "images/DLY/players/12.webp",
+    "27c843fe9966d2959f29eb1c2802ffb56a0852d287667dc3bb1d520e54e3e2f0": "images/DLY/players/15.webp",
+    "b359e333b72c6df11dcca1394eab610ba42f06d8857d85881ad32bc6d32ed04c": "images/DLY/players/16.webp",
+    "f4bf7d99bb689ed999286ead2dc595085b5162d4ec2777039ff32dd46fcc7166": "images/DLY/players/20.webp",
+    "3a7fc940663be9deb6fcaed856bc5eee15cbc5461400ddbbe3fbe2a1d0761559": "images/DLY/players/21.webp",
+    "66603ae52dd215666ff8f99af1e3742eefe0eeb7fb7a433124f57b3d27e384ec": "images/DLY/players/22.webp",
+    "836a6fc4be16d11e4432b4ad97c09eb31877b6a2d1905b0575a3b6fba2539867": "images/DLY/players/23.webp",
+    "45636a24bde2d780b8c2bb8d0bc152e9f2deb38c4187ec61525fa30aed3954c3": "images/DLY/players/24.webp",
+    "fb5b482d2df198c7c00d6c5c88e3224b2bf4f9baddbaaaf35d06dbfce5d02a4b": "images/DLY/players/26.webp",
+    "88da0603bbc6b6f423cf2e2f88f624085844dbec0cd48d2d5841901bb0e79bfe": "images/DLY/players/27.webp",
+    "88b67c15ac57591250d479fabffbf74b35d17fa55205cb1e7769f24f409677fa": "images/DLY/players/28.webp",
+    "d9ad6f81048b6093f669d2f48a36e92df101c59f3b9dc5f7f630035a703d1bc5": "images/DLY/players/30.webp",
+    "3167472f11d4c43b79d0234d97417989f09369ca4e6766aaa2de43d2ff9564b1": "images/DLY/players/32.webp",
+    "296d2d17a427240bd3caba9f52354d1b5730a9e7691d25b2659eeb036bb43874": "images/DLY/players/33.webp",
+    "26b6de769a808bc6507fcba9db1009ec639e6caccd029845893c190d1d6dc18b": "images/DLY/players/37.webp",
+    "c2156e782bf3050b31e66aca4f51269851ccedb16ad18bc9a7e28860728d7b6d": "images/DLY/players/38.webp",
+    "e7b177977576b55297ebcdc5e46cf1ec7f52fb17e3096cf21767473d55afca60": "images/DLY/players/40.webp",
+    "1aba125809997d5bdf65309a64cd01b03233a876bdb3f6401511e05ac47ced21": "images/DLY/players/44.webp",
+    "de3a376eff88b2f5d733e3cf8f37b74cdabf10025fc8e6ddb57abfef9034ca8e": "images/DLY/players/56.webp",
+    "ef47da1159ec7fa48af7ab844c154a0866ca40197afcf865972adbe27476a20a": "images/DLY/players/59.webp",
+    "9a7e8f824736c83ab678b22f87ec2fb5e378ad8e20593f078d957e16872fe77c": "images/DLY/coach.webp",
+    "497bebd700e7f3cca31d6a5237a1ec22ef730fe1e6fe2c8d2c3b53bd932606f5": "images/SZX/players/01.webp",
+    "6bba5acd8bda316378e4ec7915497c1447ca8b963b074ae5ad72fc6159d99be3": "images/SZX/players/02.webp",
+    "9751195c8b4c093d879d30c9ca5ba4b1618dc366f5171c0871f366f8911e4c1a": "images/SZX/players/03.webp",
+    "868689c39c8a82fbd145df5b67cfc7bd7e070cf399c2a4f1891f9bac0ba78cc5": "images/SZX/players/04.webp",
+    "697bbd9c26dc65cda44fb098c201a0418c78480af24d6a7cca9670df8ae44a1e": "images/SZX/players/06.webp",
+    "cd00491fe5c7c6e1186d77f82b03b5375dff960abd60ba42fa7047c76b0e3d38": "images/SZX/players/07.webp",
+    "b471e2652d6a99dfd644d77226af8a24472f91f05d4300533dfa6942f063615e": "images/SZX/players/08.webp",
+    "1fe4ed63957177e21e8b1f57655c2a47a8e7e70ac378995330bd94a5e04aaa83": "images/SZX/players/10.webp",
+    "5d0126a7171b645f7c46b337ca0a6424ba6b88c40d9f01e9a60589d46068d6e4": "images/SZX/players/11.webp",
+    "be64f3dfc50af1bf528641fbb392b29870650eecff6d037f64e5bad057b7ef61": "images/SZX/players/13.webp",
+    "a058e1f62e011a0db181eeb0028eefed0b0a215745e506690c064dded0921a8a": "images/SZX/players/14.webp",
+    "786977a0c7e345c324daa5e0b2315c5de7724447b99fb201340bd136f7ec6a2f": "images/SZX/players/15.webp",
+    "da4faf858ffbc91f358904dea284b755ab0bd49ddcd0ec3ba701d51291069082": "images/SZX/players/16.webp",
+    "633ff0c9cd46adc0921abee5e11b80490b0395e6450d1f10386edf509b62d5c5": "images/SZX/players/17.webp",
+    "625e0dc7afa1f023d6cded7511e2a375409dbd94c2bef1c3ab2c3bc685d8104a": "images/SZX/players/19.webp",
+    "fd67989ce8327aaa929fd34a926937a79624f71ebb69d514722da7f840fb6550": "images/SZX/players/20.webp",
+    "4810650cc480d460362ffe32a163986f2c28667309b77b5a49b8ff567ff061db": "images/SZX/players/23.webp",
+    "b970e060adbef8e2dcc11e1ef888f72f22a7446719e6d1142f13f7f2ad535f0a": "images/SZX/players/25.webp",
+    "d352fce71d11dde359ee44606bedf27c139cc3a989937c1ec68aeef543278e2d": "images/SZX/players/29.webp",
+    "c790dab99275da4a4732d09a428a92c398e18e7aef1b51822fc2b52fbf7f1d75": "images/SZX/players/31.webp",
+    "02228325dcd92ade4bbffed1714ad1d506b37782898a27fb9c6a2eeca65c0a92": "images/SZX/players/35.webp",
+    "aa5613f4374dcf724d1102ca8c30e1e4af787c7c7e47b2e19cfd6f4c4395cf32": "images/SZX/players/36.webp",
+    "be3aa6d468401399cccc9f3b5b8920c9688020740bcef136d825ad5f72b4aeb5": "images/SZX/players/39.webp",
+    "99f9db6039475a97630a93bf2e29e75dd754a7f7170f49d50457b99bf65e9b01": "images/SZX/players/46.webp",
+    "c7a308bda94c51b745324bd9fa9981ddd1ad4672fd58464722765242dd899844": "images/SZX/players/49.webp",
+    "b7dbd5d28881a4213b287468a73ac8ac15d894202258db965c5967746b12bcb9": "images/SZX/players/54.webp",
+    "55f7643669a7b33636c8d7dd6fc1aacaac56132fd4e216f561e4876653f99a31": "images/SZX/players/56.webp",
+    "72892c2b3e7ddc16aa007bab0ecbda3c4fbfe37d12dea92a6c6632bc6dcff35e": "images/SZX/coach.webp",
+    "65fd78c96f6769526905f71cbc72b7bebcd3c3cd4172945545841753758acf13": "images/WHT/players/01.webp",
+    "e420646984660259623fae2b500af1917871a281c564482359f4446cb4319dc2": "images/WHT/players/02.webp",
+    "214a198a0d8d4621cc7ba44bd16fd08581691489348a1e275cfb5202041de0d7": "images/WHT/players/04.webp",
+    "4df30af3a5334becd75b13409402be03cd8193e0d1d233d75800e2ae92f1e224": "images/WHT/players/05.webp",
+    "5a5c2ad7272385d7f5e1cf6ba6ddb80ec4413cee0ab8dab8561ef5b37ea94b69": "images/WHT/players/06.webp",
+    "eae8138567bd5c72b927e84c620f67178e0ba3d6bcb058a138354c0f864c864e": "images/WHT/players/07.webp",
+    "44493fbb8fb8952683097a61ad64a8f174f33e320d5cef8a041b7b88be953cf5": "images/WHT/players/08.webp",
+    "7fe70cd32c15d40febf201e341c33ad0ccae604181afcc58882045dd7628297d": "images/WHT/players/09.webp",
+    "22007d56d3c82d083e8992e40495edddbad1575135cf901704e01fa4e00211f7": "images/WHT/players/10.webp",
+    "dd8abaed6656df5bbbe96d6aa50a9171649e46d296c25df9b145f30816b4316f": "images/WHT/players/11.webp",
+    "bdd7caea71ab4a3f4fd3a3f0edeeaafcac371f8da0b34c4f9dfb9e7b8e459fc1": "images/WHT/players/12.webp",
+    "9d6545b20c31b5a0a51d43cd05426d12c81158a3c7534dac9ad64d5ed6e2b382": "images/WHT/players/13.webp",
+    "7d5b8e264465ded39e6fb25e86e3785719732d0d0c23cfe29408941d9fed8e12": "images/WHT/players/15.webp",
+    "f44f6fcf6a4134b42b64dab5b4b6e88076e338ee320cb1fe376426909be30e71": "images/WHT/players/16.webp",
+    "3837fe0ba0963de88bd1fee46c429688b27bed11e33a5372367a9ce2c2c35424": "images/WHT/players/17.webp",
+    "49eadecbe59afbfcd6f1eab147194cad9135d4ccc0085509e9703ab77202ec61": "images/WHT/players/18.webp",
+    "d7da44df081775f7431d58d996b579684e358dbbb481627cfa18d6e26a0e9375": "images/WHT/players/19.webp",
+    "6b6a894585e5c5a1e0d78fd4a600c9e0201712789835c9e163e5390d4f54e24f": "images/WHT/players/20.webp",
+    "8530596728134433aec4e42c7e73171873ef50bfe05fe40dd8d8bc4975c59903": "images/WHT/players/21.webp",
+    "b96f979aebef1c79f3adb9d95a729e5163727e1c6e8b246e2180d86d7c22df5e": "images/WHT/players/22.webp",
+    "50ccc2b178e53b0cc064f19c0e9befbfddd3e1195c0d5fa2d37a5b66ffabf0e3": "images/WHT/players/23.webp",
+    "39b9e92219e4e6aec6cad9606c6ccdba5131880f1339d15599ff2cf09b21ea8c": "images/WHT/players/24.webp",
+    "17738e7de3921767c6ce39cb8aae2c2642f8970ac0e921cb69b600b721284041": "images/WHT/players/27.webp",
+    "22ec83a66a6c313c367acddc3b8719e1d9875946555b0b63d125fe755c0b0d7e": "images/WHT/players/28.webp",
+    "e41e80c0c028d4399abe18317382a3741faea104074e659b98de9e796f697665": "images/WHT/players/29.webp",
+    "9cc6d81ed1fd7510126600d3268c4899b805996cdfee31739405ef6552aa9952": "images/WHT/players/30.webp",
+    "5a41945fb90c69572cea81c210967c9f40d73dc057f13a6a7b7b688f0da81147": "images/WHT/players/31.webp",
+    "29680cf5b0ae5cae3f116a572dc8f414238bc8c70a83678463237910b32541cc": "images/WHT/players/33.webp",
+    "0ec23f3dc4e98dec61c57cd7cd9bb5afd6c2a44dd6d3a781b51bd682c16e7213": "images/WHT/players/35.webp",
+    "78a4890fdbff74ee545ea1d53f730a3ebe88825bddfb466cd4b16a9cea37ad8a": "images/WHT/players/37.webp",
+    "c6f60a15f49ff8b72d919baeea068d4352c292521fb263b3c12f76611cd75264": "images/WHT/players/50.webp",
+    "67bbd57ad835958ced3dff1f3d67aeecc5697360c9aaf2c9c3ba851fcc42a343": "images/WHT/players/54.webp",
+    "ed9c0b99f49852fb20bacac0699165d506244e3ca19132524283ce6bc2996b50": "images/WHT/players/55.webp",
+    "208e9d597cdcb29d45d03c5e750765b4cef3ac0dfb3751faa955d39a2cbc6b21": "images/QDH/players/01.webp",
+    "23bc4bfecc270fafe13ebb7e5bea37ad2bb7d2846d118b10f7ea5d0b6bc78df9": "images/QDH/players/03.webp",
+    "2b4304ad87b19a273aa622b28eccde3eeceaadc92b02add91668cbe902f66aed": "images/QDH/players/04.webp",
+    "5026b318b7b6c3d1f46b92acf4c994a1a506e0b87edd4179dfbe34263fb5b014": "images/QDH/players/05.webp",
+    "9d3fbfb0ba1eef2f92ccd58ef1fe30908979bfbc4b80eca574be1d4c159f3e09": "images/QDH/players/06.webp",
+    "761f5ebfb0c39b922ee6e9917f24a21c44ece2eba7da274f35a0b52c3b61cc2b": "images/QDH/players/07.webp",
+    "48e60c7e469c28f2ed22408d321af812ccd912ca42b0b76c1b68ee4ea3f9681d": "images/QDH/players/08.webp",
+    "20dd7e2cb54eec8f8802d8628f8cc942e1313dd9b4753755bbbba81b23bacbc1": "images/QDH/players/09.webp",
+    "c61318e90869f38ca53784d93479809775ac43a43acd4bfd685e3f36f9a41f57": "images/QDH/players/10.webp",
+    "8d459abed677a13c77de16258fc19012e7731733eb84f57ca1884156a341d7d6": "images/QDH/players/14.webp",
+    "8fbb40a51b0b76af240d7eb14acd5212636edd87d93443e7bada1ce1871415e3": "images/QDH/players/16.webp",
+    "eb9a68f2c14716d1c2f2c6817f3905981d35297d95a6e379008eabe9b73e287c": "images/QDH/players/17.webp",
+    "c85713c9d8edcf5fb4f498f39f38a5b16ed67ed9dc3e51878202272abfbe01ea": "images/QDH/players/19.webp",
+    "aa014040af2f98c4084d479703e54975fe8b796c0d416fa0d3724df10a2f025a": "images/QDH/players/20.webp",
+    "e8429829682ab2dce283d36638af7bf68980c7bb1733e66a47114f33715a1c1e": "images/QDH/players/21.webp",
+    "ece099be4b8581932d6e0bfc43166ea9e04c816a0ea574ac06cf19eae060b349": "images/QDH/players/22.webp",
+    "c7d2523b8107c61874630d10f599b76c0a642e752819b4924deeb1c0babbab6a": "images/QDH/players/23.webp",
+    "d1a18316c372d104818d241dd91528f42476694799294b34d8472f2be7d2a054": "images/QDH/players/24.webp",
+    "281d98a712f0e8b449416fdbed81680934c7fc252fbb36a1abde9cffe619c717": "images/QDH/players/26.webp",
+    "f69f0b47152c96e92325e6598d62c8d228fa6ce5e654845024ea567d0f8d32dd": "images/QDH/players/27.webp",
+    "d4610dc28e87d6ccb01fe4285198eea9aed5d630a32183819510d2ca802f9d19": "images/QDH/players/28.webp",
+    "0c15f4408c48694a4e5f5a5dbfc1ceb938e3d7603af55762d3973ae3d7775831": "images/QDH/players/29.webp",
+    "cc50d972e1ea03c78f8e42c694488cb56c98cb7c20582dc705a0b496db5dbfd3": "images/QDH/players/30.webp",
+    "ae8931dc28cbd4664466d96a276dc1ed163910d10b856989c36decf6f9509e7a": "images/QDH/players/31.webp",
+    "a7fabbd6ed77d60ec4478b6f87219c737487e1ff930b8c337788f65181a9bea4": "images/QDH/players/32.webp",
+    "86b522b49ea528ba908185f629b7c9a6927a9d329dcc3bbb14b33e23bf0f34ad": "images/QDH/players/33.webp",
+    "fbf46ec3380587c3c2fd6009248fc6f73cee3f29d05b365970ea9809aa7dce65": "images/QDH/players/34.webp",
+    "fd17d3a5f932c57f57883bb6b92aebd30dda1b4648bca4e087cfffdbcee0b157": "images/QDH/players/37.webp",
+    "e50a142bd8c130de8cebbbdb960faf9fbd754d9368a3c2060d8495b35c6da27b": "images/QDH/players/39.webp",
+    "f5e0c42b988d454c2c65f69324718ffa6c7cee2fccea3e35bc7e5c68f3e0f04a": "images/QDH/players/43.webp",
+    "a84e7135562ed127900944ff3e946dd3126f7dce1746bfeef8847a16ca51eff0": "images/QDH/players/47.webp",
+    "1d4e90595814e2da5e94bcf2d080f7e253208e6a19f01e4ba43867858236d47b": "images/QDH/players/51.webp",
+    "5136d957fb49521f7f1c17af48a61af60f5112b54fca2eae3cdf01462ec579d1": "images/QDH/players/52.webp",
+    "408e47f5038371ea0140396da6036ea02ce55b55473b397cec2c9eb8071f6708": "images/QDH/players/53.webp",
+    "4042b80fb287733c83f4f4f4e0de1028e2a8dbe0a3cc433970cb57ea3c83da29": "images/QDH/players/55.webp",
+    "265ddffc937443d1b44632469a5f4700c348e46c9e8a5542d950dd6af1076a08": "images/QDH/coach.webp",
+    "5db18b8227500c27ab9187670fda223e7628cc23b75f3d311fda0e1b4d70b2f5": "images/QDH/assistant.webp",
+    "a21fd693b532ca5206204bd38c516ee0c73d292af8f0fa550445e9609d6e8fff": "images/LNT/players/03.webp",
+    "34321c22300d81147d45ce7e9566336328e7b1ec72ee1a1899a0e89a1c360019": "images/LNT/players/05.webp",
+    "fa417b04781005119d25c1ca3bdbba70b048b742a4d07489df55af9465d7dfe7": "images/LNT/players/07.webp",
+    "f4d267235c3ff77c9d7c963176fdf6e8e32d8e74cb02574ad94db5bdd6ed09c7": "images/LNT/players/08.webp",
+    "88071a9247e9b3ac4e8a8b90003949927fc013d74834923f954883561228df0c": "images/LNT/players/09.webp",
+    "7ba550baad525d3f02ac80f35f22ad15f3ad732d2d6c7b3640280accc6e5dd3f": "images/LNT/players/10.webp",
+    "46d3fe8e119796c88cd4c0a41bbdf66439209612a014db2c3816810627c5d3b2": "images/LNT/players/11.webp",
+    "5c51f35fea15bd44d6651380de241573d8390b5333c351e51af387018ee71e8f": "images/LNT/players/13.webp",
+    "6ee85567bf8555cf652583c8ac2f10984ab1a170a7a3bdd469e8db6b6937b59d": "images/LNT/players/14.webp",
+    "51db7510b26549692fc86b8f904a0b8b4179fa34b8155e563e851fec57049f67": "images/LNT/players/15.webp",
+    "d4f933b2fa77380b4f358276e9d6d127901d298884ada5c2f553f3579f68692e": "images/LNT/players/16.webp",
+    "f9aa14be1b5b4d91c326b3a932d713207cefa0a4035acd61c57d0e49935f7c96": "images/LNT/players/17.webp",
+    "913265a7e0cdb7172a4f8b02d5d9bf9c952a3f9efb9f7d61f26587c523666be9": "images/LNT/players/18.webp",
+    "e1057444cdc74de47ae0bcd8eeeb70c5ffff9774fab80f40d53bb26def9feafb": "images/LNT/players/19.webp",
+    "bcfdd91f5f3e2ede8b1ae2f48668053b9f608b75d987710af99301eecf9687de": "images/LNT/players/21.webp",
+    "882f91d7214a5007a00196af0d0f9f1a3cae44577aaf3435176dc0657d0cfa20": "images/LNT/players/22.webp",
+    "8254bd6fd5e2114d6361d36a6a03729bf65ebf55d94fba7408edc64cb8fe088d": "images/LNT/players/26.webp",
+    "9b062abdd812c4929ee2ba3a81e9daa35ee410d3817f52ddd346119a4fcb7078": "images/LNT/players/27.webp",
+    "654d2e2b6c8801f26274c5a316d528a58e60318295ba87244e420cfb1e79f3df": "images/LNT/players/28.webp",
+    "e3f2fb8fc49890f40a515a61842477152db4d386bd391a49764fbe72b19fa392": "images/LNT/players/29.webp",
+    "6fb6e495ba48f0428f0cef2c287634b3175673d720d2cc58619b864a29307fcf": "images/LNT/players/30.webp",
+    "828832ac7fe186b3218270d12ef128e6d50aa303ecf3d12ea2d32874b458fb6d": "images/LNT/players/33.webp",
+    "6da2f8184389361a13284eda562eab1d81db819501d3e9d34778fada13970c01": "images/LNT/players/34.webp",
+    "f6ab6126f7840cfd13251b94b8abafd4ed1dd5882831d452eb6ccf6844467756": "images/LNT/players/35.webp",
+    "2edcb4f26cde50c2f2d5c1ecf41baace59c40e137a6af1625c73e3d593dd918f": "images/LNT/players/36.webp",
+    "61d65d18ca919f1b15eb2453092de41267cdac83f983114bef7c952989c32687": "images/LNT/players/37.webp",
+    "69a7a66cca07a55780717d1fda3d1c601bfb9e163adce801d656188dbf3080ee": "images/LNT/players/39.webp",
+    "829be13ac6588bf1e1a8144eba00332527502c1d677602bbe0afc0dd3132c5f2": "images/LNT/players/47.webp",
+    "e4041f28691f9ff52bc8467198a79d915be272d4a5fee1ea48b79dcbd481b55d": "images/LNT/coach.webp",
+    "486baab90b6036924205679ec6f2897c0fda968afdfe81d439b48e7c6d3fe387": "images/CQT/players/01.webp",
+    "bb61d885cc66e5d52668b132fe585a73bb0f6ee46925511d9537e1a6b28d8249": "images/CQT/players/03.webp",
+    "3ef8516fb77317db20dc609e2a219e284d7206497874d41c8ea33259de2d53fa": "images/CQT/players/04.webp",
+    "86bc9e760916c8da4b3ca95c864472c97ad789841725d503607f7c4d6442be7d": "images/CQT/players/06.webp",
+    "6595067738008240df25eb2251d83f903564e61d9a405e7a49caa476460360a2": "images/CQT/players/07.webp",
+    "f1f4efd4ecfc37643960f7e4581764a2b46bd6cccef34fc750868188cf6ef9ed": "images/CQT/players/08.webp",
+    "fa5bebb12293414f0e6aedf0eac16fbb018fe5ed9274138e524cc9d2fc5fb669": "images/CQT/players/09.webp",
+    "754952a49a7c2daa67f57aa60a504798bb5a143c6cd153d8e1471d241f15a74c": "images/CQT/players/10.webp",
+    "6a84b974bb37876e6c815b0225ea4f6976f5dc641707a765a7c31146a3f8bff9": "images/CQT/players/11.webp",
+    "b335dc74e8d84c766bcd49ddc20505053ffa175db6fbfd959961b1d614d4ddc1": "images/CQT/players/15.webp",
+    "8fb84468ca52268abe69d5030022e76b39d99829032ac49646099fafdebc001f": "images/CQT/players/16.webp",
+    "4c81af36d605dd294666717d060bea46afb11958ec0216ce9cce7a18d4be03a1": "images/CQT/players/17.webp",
+    "bae2db969edad24547c267c8a80a13b434a91412aabab32766b628c0a6c8aa11": "images/CQT/players/18.webp",
+    "34d5891418179a6e8e9ecde3ea7e99d7b1275b0f4ed8479430d013f99a2de134": "images/CQT/players/19.webp",
+    "82885e220452a122c4bdea78df053dadba629ed7da9d2083f4d55fb333d3cfd4": "images/CQT/players/21.webp",
+    "4b01b935c4f3fcee1fb0f5fff4908bf9cf32ece86caefcc8e6a9f52fb3736731": "images/CQT/players/24.webp",
+    "a537f9f91c7ae83166796e817909d80ac6bbba849aa58f1c7c4d544e9c92b0cb": "images/CQT/players/25.webp",
+    "e97c7fccca038e41a932fdba419f9a66e4bdb8de2bcbf1bf348961f7a1d41c44": "images/CQT/players/26.webp",
+    "b265f3e7de26f17d1f151b2c420c3fdd38e83d58e75e1f1b15927ab386680744": "images/CQT/players/27.webp",
+    "34a879d1fb2aa2fa4fb11618d6b2fd984f78b2b6067a07d80295e192b37e811a": "images/CQT/players/30.webp",
+    "355bf449d7351a2683ddf84e416bbea0dd098836702fbb7a202e0036bbe55799": "images/CQT/players/31.webp",
+    "a870e21a2a49b46fd471ce90970695a33dd4fe507f4e58e232f251e4fa820e20": "images/CQT/players/32.webp",
+    "738d46dca8539cdf57a1fadb9beafc7e198230dd5158912e94bb0f7d3dc077b7": "images/CQT/players/33.webp",
+    "3344406cc08c3c3c082aa1e4f66e98430db4b73f14a82f0047f6ceb522f7ae48": "images/CQT/players/37.webp",
+    "75f7f7995c0f9c49fc7ecd3c15e9ea8be47e3576346d2acfd04c2798b481f5ae": "images/CQT/players/38.webp",
+    "0205a029e0c7e0c3e322a44300087b66551ee857c89673f240db82bd0319779c": "images/CQT/coach.webp",
+    "68762c7de70d256593f75b06f95e058120a79893b63467c7122d315b6a3510c9": "images/SDT/custom-crest.webp",
+    "02a7a84e21ef69b1d83622e2295609a18282362a81fd2bd4912aa046a7d15321": "images/SDT/coach.webp",
+    "e6386b052cc425359f3f9d1a65aca9fc7abdeda6ceaa1bc2bcf41de2c5cf6b73": "images/SDT/players/14.webp",
+    "4466c6b7f8df918b5fa79a04e75a7bb8c56a9893167846da551d3738e12a15c2": "images/SDT/players/03.webp",
+    "cc0b5564e6c67f58d4ea5f590b120a8863a31c3d7b951b928fc5d9e0ffccac5b": "images/SDT/players/23.webp",
+    "d528958b35182ac32c87a0a8a80959e231568daa8a6043fe0eb688a865f5577a": "images/SDT/players/11.webp",
+    "e846b82b3013a54948665e5f7b176c07a0edc3f96e47a8470c24d4d0c801617b": "images/SDT/players/07.webp",
+    "a98db850d2b2adf8e099bff1906f19db80aef2d4fe6ea41eaddec7f47ed98295": "images/SDT/players/22.webp",
+    "ee86459adecd78a90994a75ca5b920d84bcdeff3aedfb81fda985215cade8789": "images/SDT/players/08.webp",
+    "626bae2ea4a39a7bb3d9580a6d614e1d1ccbe520ca88d461952dc585286fb8ed": "images/SDT/players/29.webp",
+    "29c5964e317c123cc14bdd35d43f7379da56fc62a9f8c12be8e17e3a8c511600": "images/SDT/players/09.webp",
+    "55726f251fe2590d2813ef78ff8ab88621d2cd5641fd0661938eca9f55288762": "images/SDT/players/19.webp",
+    "86efd29b8b361fe09e0aa39d4f73499efd368e5c5337c7d7d4b2b3c7add11444": "images/SDT/players/10.webp",
+    "fd840942923fadd914042b24bc48f4e843fb06b387f83e58b99b0f0eaf7941f9": "images/SDT/players/01.webp",
+    "72465aaeb430649131e5d09377eb57df6273ed7bf18a7b116d1070244af3b260": "images/SDT/players/02.webp",
+    "20df5a621a698009bc8abc8f7e0b663690a1f346a9a4252d1ae7477d41a1d3dc": "images/SDT/players/06.webp",
+    "bbd6cb341fbad02794caf805b4cfedea7357cf87ad119083692f3c0b85ed6344": "images/SDT/players/17.webp",
+    "b8d7cc9a2c568cce0c8d89b57f166d9042ba333c2ca5776fbe5239635bbc5056": "images/SDT/players/28.webp",
+    "f8a57da38759471a51201e6084e4ccae0d207357657b3802c7b4591136ab841d": "images/SDT/players/32.webp",
+    "280b0f95672bd17a145f50e1ebfb513b179f470b86b449b962de87b5ecba815a": "images/SDT/players/33.webp",
+    "b75e6ea6da9a4b3066c6474897dfe0b282877186ab9debbfea670c8e96241ebb": "images/SDT/players/34.webp",
+    "2b13a9ec58e3c65804740b7cecfcb3196608afe85335d461c9ce4f8cb93b2d25": "images/SDT/players/35.webp",
+    "ccb5d26fc0bba65938be7a90b37deccd40366e25cafd114aab30ba5b07fbc1f1": "images/SDT/players/36.webp",
+    "b708bd6da2cb6f206ccd8726a116ebf16a83f8c89535a68b3c3c9ae5b3417c48": "images/SDT/players/38.webp",
+    "a25f04af77e8fc37e15f79f3605de88cf8b18ce0c0125d83fefc96619e056a20": "images/CDR/custom-crest.webp",
+    "b15b2993240b757d8de45cb6a332ede41cd8bf4073300f9a89e8fc6226b2e154": "images/CDR/coach.webp",
+    "af4f2ee7bd4b143378afd9ab70a112388b0bfe7a1ccc001c682dfbf1ef1bc245": "images/CDR/players/32.webp",
+    "1e15e9f89990a79f4f33b2d5f7f6553c011ed6631c5f944e18608e1d62bc57e8": "images/CDR/players/04.webp",
+    "9a120e1b02e2c1a3d4fe1444215f4bcbf7dd8b7da2dc5b7b3376237bb4b5af62": "images/CDR/players/28.webp",
+    "60df7aa6d3bd9be48246f960643ad2cfe5dfa141df37aec0c5a4977000faeb41": "images/CDR/players/18.webp",
+    "1e93cf0361d5e3a8e5b6fa47b87cc5514fd0c1c352523840e12a99ae2426067d": "images/CDR/players/02.webp",
+    "de51673bb40d4e58ea70c702779b9060a33aa7d47a75462085c372aa54f5f677": "images/CDR/players/16.webp",
+    "3042421022af943ce02df8059ccbd827b63e3e83ce59630eca22a662711faf1f": "images/CDR/players/10.webp",
+    "77bd4545c0bfb313f607800173a48fcf855387c485f46c1c1f357b006c29a63c": "images/CDR/players/05.webp",
+    "832dc0bc76fed991274f0b6e6e3d692218fb3058c5fc6a1da64f7963cb88c20d": "images/CDR/players/27.webp",
+    "e1a7fed3c4eca28bc87be50473a6b120f93ba9e9a9003c00fb0e86fd201b2547": "images/CDR/players/09.webp",
+    "0ce00afb7ecd3c0c2c64ca2c543b08e62229e54c5410e537e074fbef10c2e834": "images/CDR/players/11.webp"
+  }
+}
