@@ -125,6 +125,10 @@
     const a=node('a','',title+' ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;
   }
   window.createClubPage=({onApply,onCancel,library,getAsset,onSaveTeams})=>{
+    const preview=ref=>{
+      const src=getAsset(ref);
+      return window.SiteFiles?.preview(src)||src;
+    };
     const page=$('clubs-page'),selects=[$('clubs-home'),$('clubs-away')],apply=$('clubs-apply');
     const dialog=$('club-dialog'),host=$('club-editor'),feedback=$('club-feedback');
     let project,pair,focus,saved,originals,saving=false,editor=null;
@@ -149,7 +153,7 @@
           saved.set(id,edited);originals.delete(id);render();
           feedback.textContent='已保存到本机';
         }
-      },getAsset,dismiss);
+      },preview,dismiss);
       if(fromPreset)host.querySelector('.le-status').textContent='正在编辑首轮副本。保存后会替换「我的阵容」，首轮原始名单继续保留。';
       dialog.showModal();
     };
@@ -188,9 +192,9 @@
         b.style.setProperty('--main',t.primary);b.style.setProperty('--deep',t.deep);
         const mark=b.querySelector('.cl-mark');
         if(t.crest){
-          const image=mark.querySelector('img')||node('img',''),src=getAsset(t.crest);
-          image.alt='';
-          if(image.src!==src)image.src=src;
+          const image=mark.querySelector('img')||node('img',''),src=preview(t.crest);
+          image.alt='';image.loading='lazy';image.decoding='async';
+          if(image.getAttribute('src')!==src)image.src=src;
           if(!image.parentNode)mark.replaceChildren(image);
         }else mark.textContent=t.short;
         b.setAttribute('aria-pressed',String(id===focus));
@@ -206,10 +210,10 @@
       const t=team(focus),custom=saved.has(focus)&&!originals.has(focus);
       const crest=$('club-crest');
       crest.hidden=!t.crest;
-      if(crest.hidden)crest.removeAttribute('src');else crest.src=getAsset(t.crest);
+      if(crest.hidden)crest.removeAttribute('src');else crest.src=preview(t.crest);
       const coach=$('club-coach');
       coach.hidden=!(t.coach.photo.startsWith('data:image/')||window.SiteFiles?.isPath(t.coach.photo));
-      if(coach.hidden)coach.removeAttribute('src');else coach.src=getAsset(t.coach.photo);
+      if(coach.hidden)coach.removeAttribute('src');else coach.src=preview(t.coach.photo);
       $('club-name').textContent=t.name;
       const country=window.LineupFlags.name(t.coach.flag);
       $('club-info').textContent='主教练  '+full(t.coach)+(country?'（'+country+'）':'')+'   ·   '+pattern(t);
@@ -226,7 +230,7 @@
           const item=node('div','cl-person');
           item.append(node('b','',p.number));
           if(p.photo?.startsWith('data:image/')||window.SiteFiles?.isPath(p.photo)){
-            const img=node('img','cl-face');img.alt='';img.src=getAsset(p.photo);item.append(img);
+            const img=node('img','cl-face');img.alt='';img.decoding='async';img.src=preview(p.photo);item.append(img);
           }
           item.append(node('span','',full(p)));
           if(p.flag&&p.flag!=='CN'&&window.LineupFlags.name(p.flag)){

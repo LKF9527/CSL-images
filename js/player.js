@@ -168,6 +168,7 @@
     duration = Math.round((scenes.at(-1).start + scenes.at(-1).duration)*1e6)/1e6;
     active = -1;
     stage.reset();
+    window.SiteFiles?.prioritize(config.teams);
     $('fixture').replaceChildren(); scenePicker.replaceChildren(); $('ticks').replaceChildren(); $('cue-rows').replaceChildren();
     cueButtons = [];
     for (const [i,team] of config.teams.entries()) {
@@ -501,11 +502,14 @@
   };
 
   async function initialise() {
-    setup(deepCopy(edition.config || window.LINEUP_DEFAULTS));
     const saved=await storedEdition();
+    if(window.lineupCacheReady)await Promise.race([window.lineupCacheReady,new Promise(ok=>setTimeout(ok,120))]);
     if(saved) {
-      try { setup(saved); } catch { notice('已打开内置阵容。此浏览器保存的配置无法读取。'); }
-    }
+      try { setup(saved); } catch {
+        setup(deepCopy(edition.config || window.LINEUP_DEFAULTS));
+        notice('已打开内置阵容。此浏览器保存的配置无法读取。');
+      }
+    }else setup(deepCopy(edition.config || window.LINEUP_DEFAULTS));
     // Poster only. Playback and the exported stream both start at time zero.
     paintScene(0,scenes[0].duration*.68);
     editor=window.mountLineupEditor($('lineup-editor-host'),config,applyEdit,getAsset);

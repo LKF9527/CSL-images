@@ -3,6 +3,18 @@
   const message=document.getElementById('site-wait');
   try{
     if(location.protocol==='file:')throw Error('静态网站需要通过 HTTP 打开。请使用 TRAE 预览或部署，离线使用请打开演播台另存的单文件 HTML。');
+    // Register in parallel with loading the JSON. Never hold up a slow or unsupported host.
+    if(navigator.serviceWorker && window.isSecureContext){
+      const sw=navigator.serviceWorker, script=new URL('image-cache.js',location.href);
+      const start=async()=>{
+        const old=await sw.getRegistration();
+        const current=old?.active||old?.waiting||old?.installing;
+        if(current && current.scriptURL!==script.href)return;
+        await sw.register(script.href,{updateViaCache:'none'});
+        if(!sw.controller)await sw.ready;
+      };
+      window.lineupCacheReady=start().catch(()=>{});
+    }
     const get=async name=>{
       const r=await fetch('data/'+name+'.json',{cache:'no-cache'});
       if(!r.ok)throw Error('未找到 data/'+name+'.json');

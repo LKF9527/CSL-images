@@ -14,10 +14,71 @@
     return /^images\/(?:[a-z0-9_-]+\/)*[a-z0-9_-]+\.(?:png|webp|jpe?g)$/i.test(path)?path:'';
   }
   const isPath=ref=>!!relative(ref);
+  // Previews are derived views only. Keep roster fields, backups and the renderer full-size.
+  const originals=new Map();
+  for(const src of Object.values(published)){
+    const path=relative(src);
+    if(/^images\/[A-Z]{3}\//.test(path))originals.set('thumbs/'+path.slice(7).replace(/\.[^.]+$/,'.webp'),path);
+  }
+  const noPreview=new Set();
+  function preview(src){
+    const path=relative(src);
+    if(!path||location.protocol==='file:')return src;
+    const thumb='thumbs/'+path.slice(7).replace(/\.[^.]+$/,'.webp');
+    return originals.get(thumb)===path&&!noPreview.has(thumb)?thumb:src;
+  }
+  document.addEventListener('error',event=>{
+    const img=event.target;
+    if(img.localName!=='img')return;
+    const thumb=img.getAttribute('src'),path=originals.get(thumb);
+    if(path){noPreview.add(thumb);img.src=resolve(path);}
+  },true);
   function resolve(ref){
     const path=relative(ref);
     if(!path)return ref;
     return path.startsWith('images/uploads/')?path:(retryPaths.has(path)?backup:imageBase)+path;
+  }
+  // Warm the two opening shots first, then interleave starters with bounded concurrency.
+  // Bench portraits are requested by the lineup/editor views when they are needed.
+  const warm=new Map();
+  let generation=0;
+  function prioritize(teams){
+    const token=++generation;
+    const refs=teams.flatMap(t=>[t.crest,t.coach.photo]);
+    const players=teams.map(t=>t.rows.flatMap(row=>row.players));
+    for(let i=0;i<Math.max(...players.map(p=>p.length));i++){
+      for(const squad of players)refs.push(squad[i]?.photo);
+    }
+    const wanted=new Map();
+    refs.forEach((ref,i)=>{
+      const path=relative(Object.hasOwn(artwork,ref)?artwork[ref]:ref);
+      if(path&&!wanted.has(path))wanted.set(path,i<4?'high':'auto');
+    });
+    for(const [path,img] of warm){
+      if(!wanted.has(path)){
+        warm.delete(path);
+        if(!img.complete)img.removeAttribute('src');
+      }
+    }
+    const queue=[...wanted].filter(([path])=>!warm.has(path));
+    function next(){
+      if(token!==generation||!queue.length)return;
+      const [path,priority]=queue.shift();
+      const img=new Image();
+      warm.set(path,img);
+      img.decoding='async';img.fetchPriority=priority;
+      img.onload=()=>{img.onload=img.onerror=null;next();};
+      img.onerror=()=>{
+        if(token===generation){
+          const retry=retryURL(img.getAttribute('src')||'');
+          if(retry){img.src=retry;return;}
+        }
+        if(warm.get(path)===img)warm.delete(path);
+        img.onload();
+      };
+      img.src=resolve(path);
+    }
+    for(let i=0;i<4;i++)next();
   }
   // A CDN can retain a 404 after a new portrait has been published.
   function retryURL(url){
@@ -253,5 +314,5 @@
       el.replaceWith(copy);
     }));
   }
-  window.SiteFiles={isPath,resolve,normalize,restore,exportJSON,embedSprite,standalone};
+  window.SiteFiles={isPath,resolve,preview,prioritize,normalize,restore,exportJSON,embedSprite,standalone};
 })();
